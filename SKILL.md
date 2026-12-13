@@ -1,12 +1,11 @@
 ---
 name: manuscript-writing-kit
 description: >-
-  Unified LaTeX manuscript writing pack v1.1: environment, bootstrap, writing
-  contract, multi-pass collaboration, polish, citation with Zotero, table verify.
-  Use when starting or revising an academic paper in Cursor, freezing narrative
-  after a draft, auditing terminology/claims, polishing sections, resolving cite
-  placeholders, or verifying literature tables. Triggers on manuscript-writing-kit,
-  writing contract, 写作契约, section polish, citation workflow, dataset table verify.
+  Manage collaborative LaTeX manuscript projects requiring a
+  writing contract, evidence and terminology consistency,
+  multi-pass revision, Zotero citation integration, or manuscript
+  verification. Use for manuscript-level workflows and explicit
+  writing-contract requests.
 version: 1.1.2
 disable-model-invocation: true
 ---
