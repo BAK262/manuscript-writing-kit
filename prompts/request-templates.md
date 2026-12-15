@@ -2,11 +2,25 @@
 
 Load `/manuscript-writing-kit` (or host equivalent) and point at the main `.tex`. Fill brackets.
 
+## Chapter drafting and review
+
+```text
+按已确认提纲起草下一节。按项目契约选取同章定稿作为风格参照。只写目标节，标明需要补证的判断。
+```
+
+```text
+只评读这一节，不改文件。结合全章，指出最影响读者理解的论证或证据问题，区分局部措辞与结构调整。
+```
+
+```text
+综合这些研究，交代最关键的比较条件、共同发现和限制。保留原始研究的结论边界。
+```
+
 ## Example: preferred vs vague
 
 ```text
 Vague:     Polish this section (structure and wording together).
-Preferred: Mode B on @[main.tex] [SECTION]. Style anchor: abstract + Introduction.
+Preferred: Mode B on @[main.tex] [SECTION]. Style anchor: the closest approved example.
            List structural edits first; apply after confirmation.
 ```
 
@@ -16,7 +30,7 @@ Preferred: Mode B on @[main.tex] [SECTION]. Style anchor: abstract + Introductio
 Role: academic editor for [VENUE].
 Task: /manuscript-writing-kit polish, Mode A.
 Scope: @[main.tex] [SECTION or Lxxx–Lyyy].
-Style anchor: frozen abstract, Introduction, and settled text before this range.
+Style anchor: use the approved section for this scope in the contract.
 Lock: keep each paragraph’s main point; language only.
 ```
 
@@ -25,7 +39,7 @@ Lock: keep each paragraph’s main point; language only.
 ```text
 Role: [VENUE] domain expert.
 Task: /manuscript-writing-kit polish, Mode B on @[main.tex] [SECTION].
-Style anchor: abstract, Introduction, preceding settled sections.
+Style anchor: the approved chapter or genre sample.
 Required: list proposed structural edits first. Wait for my confirmation, then apply.
 ```
 
@@ -37,7 +51,7 @@ Logic chain for [SECTION]:
 2. …
 3. …
 Apply with Mode B. List any edits beyond this chain and wait for OK.
-Style anchor: abstract + Introduction. Honor contract terminology.
+Style anchor: the closest approved example. Honor contract terminology.
 ```
 
 ## Logic-chain then Mode A — combined exception
@@ -50,7 +64,7 @@ Chain:
 1. …
 2. …
 3. …
-Style anchor: abstract + Introduction.
+Style anchor: the closest approved example.
 ```
 
 ## Citation pass (body frozen)
@@ -81,7 +95,7 @@ Update table + .bib; remove scratch reports when done. Honor contract terminolog
 ```text
 Role: [VENUE] expert.
 Revise @[main.tex] from reviewer comments.
-Rules: writing contract; style anchor = abstract + Introduction + settled preceding text.
+Rules: writing contract; style anchor = approved text for this scope.
 Restate these requirements; I will send comments one by one.
 ```
 
@@ -96,6 +110,6 @@ I will draft and freeze the abstract myself before §1–§4.
 ## Existing draft, abstract not frozen
 
 ```text
-Mode A only on @[main.tex] [small range].
+Draft @[section] under the approved outline and use the approved examples in §0.
 Do not fill WRITING_CONTRACT §1–§4 yet; abstract is not frozen.
 ```

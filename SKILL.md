@@ -1,30 +1,29 @@
 ---
 name: manuscript-writing-kit
 description: >-
-  Manage collaborative LaTeX manuscript projects requiring a
-  writing contract, evidence and terminology consistency,
-  multi-pass revision, Zotero citation integration, or manuscript
-  verification. Use for manuscript-level workflows and explicit
-  writing-contract requests.
-version: 1.1.3
-disable-model-invocation: true
+  Draft, review, reorganize or polish academic manuscripts, theses and
+  literature reviews, including Chinese 学位论文、文献综述、章节论证、证据综合与学术润色.
+  Use for manuscript style anchors, author comments, writing contracts,
+  LaTeX/BibTeX writing workflows and citation verification. Skip ordinary
+  correspondence, general research questions and unrelated code.
+metadata:
+  version: "1.2.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.1.3** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.2.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
-Load this pack in the agent session (attach / `/manuscript-writing-kit` / host-equivalent). Read the listed module paths for the current intent before editing.
+Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
 Guides: [README.md](README.md) · [README_zh.md](README_zh.md)
 
-## Steady-state session ritual
+## Start with the requested outcome
 
-1. Confirm this pack is loaded in the session.
-2. Read frozen abstract (if frozen) + project `WRITING_CONTRACT` (if present).
-3. Detect intent → load modules in the table below (full file for active pass).
-4. Reply with one line: modules loaded + mode (A/B/C) + confirm-gate status.
-5. Execute.
+- Distinguish read-only feedback, drafting new material, and edits to existing text. Review requests leave files unchanged. For ordinary questions outside manuscript work, skip the workflow.
+- Use the material provided. For project work, check the contract and abstract status when available. Prefer explicitly approved sections for the target chapter or genre, then settled nearby prose, then the introduction. Read the relevant anchor text before matching its style.
+- An approved chapter can guide work while the abstract is provisional. Use the author’s confirmed research scope, terminology and outline. Keep unconfirmed claims provisional. See [chapter-first drafting](modules/bootstrap.md#chapter-first-drafting).
+- Keep setup proportional. A pasted excerpt needs no project scaffold. State the relevant modules and scope briefly. Do not turn internal checks into a report unless requested.
 
 ## Project artifacts (per paper)
 
@@ -39,10 +38,7 @@ Kit = framework + template + examples. **Paper story lives in the project contra
 
 ## Routing protocol
 
-1. Detect **intent**. If ambiguous and it changes modules, ask one short question.
-2. For any manuscript edit: read [modules/contract/module.md](modules/contract/module.md) principles; project contract if present; abstract in main `.tex`.
-3. **Read** every module listed for that intent.
-4. State modules loaded, then execute.
+Use the closest row and combine rows when the task spans them. For project writing, apply [contract principles](modules/contract/module.md). Read the active modules before the relevant pass. Use skill-relative paths for modules and project-relative paths for manuscript artifacts.
 
 ### Intent → modules
 
@@ -52,8 +48,10 @@ Kit = framework + template + examples. **Paper story lives in the project contra
 | New paper → freeze abstract | [modules/bootstrap.md](modules/bootstrap.md), [modules/environment.md](modules/environment.md), [modules/contract/module.md](modules/contract/module.md), [modules/contract/contract-template.md](modules/contract/contract-template.md) |
 | Fill / revise writing contract | [modules/contract/module.md](modules/contract/module.md), template; optional [examples/example-contract.md](examples/example-contract.md) |
 | Section collaboration how-to | [modules/collaboration.md](modules/collaboration.md), [prompts/request-templates.md](prompts/request-templates.md) |
-| Reorganize (B) or polish (A/C) | [modules/collaboration.md](modules/collaboration.md), [modules/polish.md](modules/polish.md), project contract |
-| Citation / `【cite:…】` | [modules/citation.md](modules/citation.md), [modules/zotero.md](modules/zotero.md), contract §4 |
+| Assess an argument, plan or draft a section, restructure (B/C) | [argument](modules/argument.md), [collaboration](modules/collaboration.md), [polish](modules/polish.md) |
+| Literature review, conceptual framing, synthesize or strengthen evidence | [argument](modules/argument.md), [synthesis](modules/synthesis.md), [polish](modules/polish.md). For structural edits also load [collaboration](modules/collaboration.md). |
+| Local wording or register (A) | [polish](modules/polish.md). Preserve the approved structure. |
+| Explicit citation pass / `【cite:…】` | [modules/citation.md](modules/citation.md), [modules/zotero.md](modules/zotero.md), contract §4 |
 | Resource comparison table | [modules/table-verify.md](modules/table-verify.md), contract terminology |
 | IEEE compsoc journal format | [modules/venue/ieee-compsoc-journal.md](modules/venue/ieee-compsoc-journal.md) |
 | Cover / submission letter | Optional companion `nature-writing` (if absent: plain LaTeX letter) |
@@ -65,7 +63,7 @@ After the abstract is **human-frozen**:
 
 1. Abstract in main `.tex`
 2. Project writing contract
-3. User style anchor (default: finalized Introduction + settled preceding sections)
+3. Most relevant approved style anchor for the target scope
 4. Target draft
 
 **Before freeze:** agent may help scaffold and draft; must **not** fill contract §1–§4 story/contributions as final (see [bootstrap.md](modules/bootstrap.md)).
@@ -78,7 +76,7 @@ After the abstract is **human-frozen**:
 | **B** | structure-safe | **Required** — list edits, wait for OK, then apply |
 | **C** | rewrite-with-guardrails | Required for meaning-affecting changes |
 
-Unspecified polish mode → **A**.
+Infer scope from the request. Default to A only for unspecified polish. Drafting a new section under an approved outline does not reopen approval of that outline. Apply B/C gates to proposed changes to an existing structure or meaning.
 
 ## Module index
 
@@ -88,6 +86,8 @@ Unspecified polish mode → **A**.
 | [modules/bootstrap.md](modules/bootstrap.md) | Chronology + freeze hard gate |
 | [modules/collaboration.md](modules/collaboration.md) | Multi-pass + prompt grammar |
 | [modules/contract/module.md](modules/contract/module.md) | Claim/naming SSOT framework |
+| [modules/argument.md](modules/argument.md) | Section purpose, argument diagnosis, linked feedback |
+| [modules/synthesis.md](modules/synthesis.md) | Literature synthesis, evidence boundaries and depth |
 | [modules/polish.md](modules/polish.md) | Prose targets, modes A/B/C |
 | [modules/citation.md](modules/citation.md) | Cite workflow + parallelism tiers |
 | [modules/zotero.md](modules/zotero.md) | Zotero MCP capabilities |

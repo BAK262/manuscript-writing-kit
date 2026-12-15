@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 1.2.0
+
+- Allow implicit selection for academic writing and explicitly distinguish review, drafting, restructuring and local polish.
+- Add section argument and literature synthesis modules with links to the existing revision examples.
+- Support scoped chapter approvals and style anchors before paper-wide abstract approval.
+- Align setup instructions with a single shared clone.
+
 ## 1.1.3
 
 - Add guidance on section purpose, evidence synthesis and interpreting author feedback.

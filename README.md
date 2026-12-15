@@ -5,41 +5,17 @@
 
 Skill pack and playbook for LaTeX + BibTeX academic writing with a coding agent: environment, bootstrap, writing contract, multi-pass section work, polish, citation (optional Zotero), and literature-table checks.
 
-**Version:** 1.1.3 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.2.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
 ## Install
 
-```bash
-git clone https://github.com/BAK262/manuscript-writing-kit.git
-cd manuscript-writing-kit
-```
-
-Register the folder with your agent host. Keep the directory name `manuscript-writing-kit` and the root file `SKILL.md`.
-
-**Cursor-style personal skills directory — Windows (PowerShell):**
-
-```powershell
-$src = "C:\path\to\manuscript-writing-kit"   # your clone path
-$dst = "$env:USERPROFILE\.cursor\skills\manuscript-writing-kit"
-New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.cursor\skills" | Out-Null
-cmd /c mklink /J "$dst" "$src"
-```
-
-**macOS / Linux:**
+Keep one physical clone in the shared skills directory discovered by your host. If it already exists, check local changes before updating. Use the same clone across compatible hosts.
 
 ```bash
-mkdir -p ~/.cursor/skills
-ln -s /path/to/manuscript-writing-kit ~/.cursor/skills/manuscript-writing-kit
+git clone https://github.com/BAK262/manuscript-writing-kit.git ~/.agents/skills/manuscript-writing-kit
 ```
 
-Copying the clone into the skills directory works the same way. For other agent products, follow that product’s skill or plugin docs.
-
-Updates:
-
-```bash
-cd /path/to/manuscript-writing-kit
-git pull
-```
+For Windows PowerShell use "$HOME/.agents/skills/manuscript-writing-kit" as the destination. Keep SKILL.md at the root. The kit permits automatic selection for matching writing requests on supported hosts. Explicit invocation is still available.
 
 ## Workstation
 
@@ -52,26 +28,24 @@ Paths in the modules are project-root relative unless contract §0 says otherwis
 
 ## Getting started
 
-1. Load this pack in the agent session.  
-2. Point the agent at your main `.tex`.  
-3. Paste **one** template from [prompts/request-templates.md](prompts/request-templates.md).
+State the scope and desired outcome in your own words. Include the manuscript location for project work. [Request templates](prompts/request-templates.md) are optional. For chapter-first drafting, record approved sections and target scope in contract §0. An approved chapter need not wait for the abstract.
 
 | Situation | Template |
 |-----------|----------|
 | New paper | New paper bootstrap |
-| Draft in progress; abstract still provisional | Small-range **Mode A**; freeze the abstract yourself, then fill contract §1–§4 |
+| Draft in progress; abstract still provisional | Draft or revise within approved scope. Finalize §§1–4 after abstract approval |
 | Abstract frozen; restructure a section | **Mode B** (list edits → confirm → apply) |
 | Abstract frozen; wording only | **Mode A** |
 | Citations | Citation pass |
 | Local argument feels off | Logic-chain reset, then a second message for Mode A |
 
-Before writing passes: the IDE builds a PDF; `manuscript/WRITING_CONTRACT.md` exists with **§0** filled. Set up Zotero when you start a citation pass ([modules/environment.md](modules/environment.md)).
+For a full build, check the project engine. Set up Zotero if the citation workflow needs it. Excerpt review works without either tool.
 
 ### Modes
 
 | Mode | Meaning | Default |
 |------|---------|---------|
-| **A** | Wording only; keep each paragraph’s point | Prefer this when unsure |
+| **A** | Wording only; keep each paragraph’s point | Default for unspecified polish |
 | **B** | May reorder or merge; list edits and wait for confirmation | |
 | **C** | Larger rewrite; ask explicitly before changing scientific meaning | |
 
@@ -92,7 +66,7 @@ Details: [modules/bootstrap.md](modules/bootstrap.md), [modules/collaboration.md
 |------|---------|
 | Freeze abstract | You finalize the abstract; body and floats follow it |
 | Writing contract | What this paper may claim and how it names things (`WRITING_CONTRACT.md`) |
-| Style anchor | Prose sample for polish (often settled Introduction + earlier text) |
+| Style anchor | Author-approved text for this chapter or genre, then nearby prose or Introduction |
 | Mode A / B / C | See above |
 | Cite brief | Inline `【cite: …】` with your search constraints |
 | Narrative authority | The frozen abstract leads |
@@ -118,6 +92,7 @@ List structural edits first; apply after confirmation.
 |------|------|
 | `SKILL.md` | Agent router (intent → modules) |
 | `modules/` | Environment, bootstrap, collaboration, contract, polish, citation, Zotero, table verify, venue |
+| Writing guidance | [Argument](modules/argument.md) · [Evidence synthesis](modules/synthesis.md) · [Polish](modules/polish.md) |
 | `examples/` | Synthetic examples, including [Chinese before-and-after revisions](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | Request skeletons |
 

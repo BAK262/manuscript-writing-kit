@@ -7,7 +7,7 @@ Kit **module** (not a standalone Cursor skill). SSOT framework for what a paper 
 ## When to use
 
 - Starting a new paper or migrating rules from a prior manuscript
-- Drafting/revising sections under a frozen abstract
+- Drafting or revising sections in both [chapter-first](../bootstrap.md#chapter-first-drafting) and abstract-first projects
 - Auditing terminology drift, claim inflation, or abstract–body mismatch
 - Pre-submission consistency pass
 
@@ -69,7 +69,7 @@ Claim-specific `\cite{}`. Reviews for broad framing; primary sources for methods
 
 | Abstract status | Agent may | Agent must not |
 |-----------------|-----------|----------------|
-| Not frozen | Scaffold; §0; provisional draft help | Fill §1–§4 as final story/contributions/terminology/facts |
+| Not frozen | §0, scoped author decisions, chapter drafts, revision and evidence review | Fill §1–§4 as final story/contributions/terminology/facts |
 | Human-frozen | Fill/sync §1–§4; polish under modes A/B/C | Weaken abstract to excuse body text |
 
 ## Workflow: new paper
@@ -100,7 +100,7 @@ Claim-specific `\cite{}`. Reviews for broad framing; primary sources for methods
 | **B** | Structure-safe manuscript edits (**confirm gate required**) |
 | **C** / explicit ask | Contract update + propagate (scientific meaning needs user approval) |
 
-**Conflict order:** frozen abstract → writing contract → style anchor → target draft.
+**Conflict order:** frozen abstract (if any) → confirmed project decisions → approved style anchor for this scope → target draft. Treat provisional text as provisional.
 
 ## Companions
 

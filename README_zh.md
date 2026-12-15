@@ -5,41 +5,17 @@
 
 LaTeX + BibTeX 学术写作技能包与流程说明：环境、搭骨架、写作契约、分节多轮协作、润色、引用（可选 Zotero）、文献对比表核对。
 
-**版本：** 1.1.3 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+**版本：** 1.2.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
 
 ## 安装
 
-```bash
-git clone https://github.com/BAK262/manuscript-writing-kit.git
-cd manuscript-writing-kit
-```
-
-按你使用的 Agent 产品，把本目录注册为技能包。目录名保持 `manuscript-writing-kit`，根目录保留 `SKILL.md`。
-
-**Cursor 类个人 skills 目录 — Windows（PowerShell）：**
-
-```powershell
-$src = "C:\path\to\manuscript-writing-kit"   # 本地 clone 路径
-$dst = "$env:USERPROFILE\.cursor\skills\manuscript-writing-kit"
-New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.cursor\skills" | Out-Null
-cmd /c mklink /J "$dst" "$src"
-```
-
-**macOS / Linux：**
+在应用可发现的共享技能目录中维护一份实体仓库。已有安装请先检查本地改动。兼容的应用共用这一目录。
 
 ```bash
-mkdir -p ~/.cursor/skills
-ln -s /path/to/manuscript-writing-kit ~/.cursor/skills/manuscript-writing-kit
+git clone https://github.com/BAK262/manuscript-writing-kit.git ~/.agents/skills/manuscript-writing-kit
 ```
 
-复制到 skills 目录同样可用。其他 Agent 产品按其技能 / 插件说明注册即可。
-
-更新：
-
-```bash
-cd /path/to/manuscript-writing-kit
-git pull
-```
+Windows PowerShell 的目标路径使用 "$HOME/.agents/skills/manuscript-writing-kit"。保留根目录下的 SKILL.md。支持自主选用的应用可按写作请求匹配本技能，也可以显式调用。
 
 ## 工作环境
 
@@ -52,26 +28,24 @@ git pull
 
 ## 开始使用
 
-1. 在 Agent 会话中加载本包。  
-2. 指向你的主 `.tex`。  
-3. 从 [prompts/request-templates.md](prompts/request-templates.md) **任选一条**模板粘贴。
+直接说明写作范围与预期结果。项目写作请指明论文所在位置，也可使用[请求模板](prompts/request-templates.md)。逐章写作时，将作者已定稿的参照章节和适用范围记在契约 §0，摘要尚未定稿时也可继续修订其他章节。
 
 | 情况 | 模板 |
 |------|------|
 | 新开论文 | New paper bootstrap |
-| 已有初稿、摘要仍为草稿 | 小范围 **Mode A**；先自行冻结摘要，再填契约 §1–§4 |
+| 已有初稿、摘要仍为草稿 | 按已确认的章节范围写作和改稿，摘要定稿后再确定契约 §1–§4 |
 | 摘要已定稿，调整结构 | **Mode B**（先列修改 → 确认 → 再改） |
 | 摘要已定稿，只改措辞 | **Mode A** |
 | 处理引用 | Citation pass |
 | 段内论证顺序需重理 | Logic-chain reset，再另发一条 Mode A |
 
-开写前：IDE 能出 PDF；已有 `manuscript/WRITING_CONTRACT.md` 且 **§0** 已填。进入引用轮时再配置 Zotero（[modules/environment.md](modules/environment.md)）。
+全文编译时核对项目指定的引擎，引用工作需要时再配置 Zotero。评读粘贴的片段无需配置这些工具。
 
 ### 模式
 
 | 模式 | 含义 | 默认 |
 |------|------|------|
-| **A** | 只改措辞；保留每段主旨 | 不确定时用这个 |
+| **A** | 只改措辞；保留每段主旨 | 未指定范围的措辞润色默认使用 |
 | **B** | 可调段序或合并；先列出修改并等待确认 | |
 | **C** | 较大重写；改科学含义前需明确说明 | |
 
@@ -92,7 +66,7 @@ git pull
 |------|------|
 | 冻结摘要 | 由你定稿的 abstract；正文与图表跟它对齐 |
 | 写作契约 | 本篇可主张什么、如何命名（`WRITING_CONTRACT.md`） |
-| 文风锚点 | 润色时对齐的样本（常为已定稿 Introduction 与前文） |
+| 文风锚点 | 优先使用作者为相应章节或文体指定的定稿，其次参考相邻定稿和引言 |
 | Mode A / B / C | 见上表 |
 | 引用简报 | 正文中的 `【cite: …】` 及检索约束 |
 | 叙事权威 | 以冻结后的摘要为准 |
@@ -118,6 +92,7 @@ Mode B，范围 @main.tex Related Work。
 |------|------|
 | `SKILL.md` | Agent 按意图加载模块 |
 | `modules/` | 环境、bootstrap、协作、契约、润色、引用、Zotero、表核、venue |
+| 写作指导 | [章节论证](modules/argument.md) · [文献综合](modules/synthesis.md) · [润色](modules/polish.md) |
 | `examples/` | 合成示例，包括[中文学术写作修改前后对照](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | 请求骨架 |
 

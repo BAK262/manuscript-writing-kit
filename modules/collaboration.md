@@ -16,7 +16,7 @@ One section (or smaller range) at a time:
 
 **Default:** send organize (B) and polish (A) as **separate messages**.
 
-**Exception (only):** user explicitly pastes the combined “Logic-chain reset then polish” template and accepts B-then-A in one turn — still **confirm structural edits before applying** if anything beyond the stated chain is proposed.
+**Combined pass:** When the author explicitly requests both passes and approves the structure, apply B then A in the same scope. Natural language is sufficient. Confirm proposed structural changes beyond that scope before applying them.
 
 ## Interpret revisions as a whole
 
@@ -30,9 +30,9 @@ When prose is smooth but wrong:
 
 1. Author supplies or endorses a plain chain: ¶1 does X → ¶2 does Y → ¶3 does Z.
 2. Agent applies chain (Mode B, confirm gate).  
-3. Separate Mode A polish (unless user invoked the combined exception above).
+3. Separate Mode A polish unless the author requested the combined pass.
 
-Global story = frozen abstract + contract. Local argument = this chain.
+Use the approved abstract and contract when available. In chapter-first work use the author-approved outline and scoped decisions. The local chain governs paragraph order.
 
 ## Prompt grammar
 
@@ -42,7 +42,7 @@ Templates: [../prompts/request-templates.md](../prompts/request-templates.md).
 
 ## When you fear losing the story
 
-Paste the logic-chain template; insist Mode B lists edits first; remember **frozen abstract wins**.
+Apply [section diagnosis](argument.md) before proposing a structural plan. Reuse an approved plan without asking again.
 
 ## Placeholders
 

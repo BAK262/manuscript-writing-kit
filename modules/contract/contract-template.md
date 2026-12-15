@@ -13,8 +13,9 @@ Copy this file into your project and fill every `【】` section. Delete instruc
 | Paper working title | 【】 |
 | Venue / template | 【e.g., IEEE journal, compsoc IEEEtran】 |
 | Main manuscript path | 【e.g., manuscript/main.tex】 |
-| Style anchor section | 【default: Introduction】 |
-| Compatible kit version | 【e.g., 1.1.x】 |
+| Approved style anchors | 【target scope → file and section headings, approval date, qualities to transfer】 |
+| Abstract status | 【provisional or author-frozen, date if known】 |
+| Compatible kit version | 【e.g., 1.2.x】 |
 | Citation parallelism | 【full / batched / inline】 |
 | Contract version / date | 【】 |
 

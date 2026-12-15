@@ -23,6 +23,12 @@ How a paper enters steady-state governance. Order matters.
 
 If unclear whether the abstract is frozen, **ask once** before writing §1–§4.
 
+## Chapter-first drafting
+
+For theses and other evolving manuscripts, an author may approve a chapter outline, individual sections, terminology and scoped style anchors before the abstract is final. Record approved scope and source headings in §0 when authorized. Draft, review, revise and verify the next section using those decisions and the usual editing permissions. Keep approved text unchanged outside the requested scope. Do not block chapter work on a placeholder abstract.
+
+Only explicit author approval freezes the paper-wide abstract. Reconcile previously approved decisions with it before finalizing §§1–4. Flag substantive conflicts to the author.
+
 ## Stage notes
 
 ### 1–2. Scaffold
