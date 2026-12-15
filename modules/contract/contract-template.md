@@ -15,7 +15,9 @@ Copy this file into your project and fill every `【】` section. Delete instruc
 | Main manuscript path | 【e.g., manuscript/main.tex】 |
 | Approved style anchors | 【target scope → file and section headings, approval date, qualities to transfer】 |
 | Abstract status | 【provisional or author-frozen, date if known】 |
-| Compatible kit version | 【e.g., 1.2.x】 |
+| Compatible kit version | 【e.g., 1.3.x】 |
+| Master bibliography | 【relative path, manually maintained or generated, export source if applicable】 |
+| Zotero scope (optional) | 【library and project collection path, relevant heading mappings or source restrictions if known】 |
 | Citation parallelism | 【full / batched / inline】 |
 | Contract version / date | 【】 |
 

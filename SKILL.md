@@ -4,15 +4,16 @@ description: >-
   Draft, review, reorganize or polish academic manuscripts, theses and
   literature reviews, including Chinese 学位论文、文献综述、章节论证、证据综合与学术润色.
   Use for manuscript style anchors, author comments, writing contracts,
-  LaTeX/BibTeX writing workflows and citation verification. Skip ordinary
+  Zotero collection-based drafting, manuscript reference management,
+  LaTeX/BibTeX workflows and citation verification. Skip ordinary
   correspondence, general research questions and unrelated code.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.2.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.3.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
@@ -24,6 +25,7 @@ Guides: [README.md](README.md) · [README_zh.md](README_zh.md)
 - Use the material provided. For project work, check the contract and abstract status when available. Prefer explicitly approved sections for the target chapter or genre, then settled nearby prose, then the introduction. Read the relevant anchor text before matching its style.
 - An approved chapter can guide work while the abstract is provisional. Use the author’s confirmed research scope, terminology and outline. Keep unconfirmed claims provisional. See [chapter-first drafting](modules/bootstrap.md#chapter-first-drafting).
 - Keep setup proportional. A pasted excerpt needs no project scaffold. State the relevant modules and scope briefly. Do not turn internal checks into a report unless requested.
+- For literature-based drafting or evidence work, load [Zotero and manuscript references](modules/zotero.md) before selecting papers. Check the author’s matching collections first, even without an explicit citation request. Library writes require separate scope.
 
 ## Project artifacts (per paper)
 
@@ -44,7 +46,8 @@ Use the closest row and combine rows when the task spans them. For project writi
 
 | Intent | Load |
 |--------|------|
-| New machine / compile / Zotero | [modules/environment.md](modules/environment.md) |
+| New machine / compile / connector setup | [modules/environment.md](modules/environment.md) |
+| Zotero collections, literature selection, bibliography maintenance | [modules/zotero.md](modules/zotero.md) |
 | New paper → freeze abstract | [modules/bootstrap.md](modules/bootstrap.md), [modules/environment.md](modules/environment.md), [modules/contract/module.md](modules/contract/module.md), [modules/contract/contract-template.md](modules/contract/contract-template.md) |
 | Fill / revise writing contract | [modules/contract/module.md](modules/contract/module.md), template; optional [examples/example-contract.md](examples/example-contract.md) |
 | Section collaboration how-to | [modules/collaboration.md](modules/collaboration.md), [prompts/request-templates.md](prompts/request-templates.md) |
@@ -90,7 +93,7 @@ Infer scope from the request. Default to A only for unspecified polish. Drafting
 | [modules/synthesis.md](modules/synthesis.md) | Literature synthesis, evidence boundaries and depth |
 | [modules/polish.md](modules/polish.md) | Prose targets, modes A/B/C |
 | [modules/citation.md](modules/citation.md) | Cite workflow + parallelism tiers |
-| [modules/zotero.md](modules/zotero.md) | Zotero MCP capabilities |
+| [modules/zotero.md](modules/zotero.md) | Collection discovery, evidence checks, bibliographies and scoped library changes |
 | [modules/table-verify.md](modules/table-verify.md) | Table row verify |
 | [modules/venue/](modules/venue/) | Venue notes |
 | [examples/](examples/) | Synthetic examples including [Chinese revision comparisons](examples/revision-judgment-zh.md) |

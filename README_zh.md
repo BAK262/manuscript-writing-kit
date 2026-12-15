@@ -3,9 +3,9 @@
 [![English](https://img.shields.io/badge/lang-English-0b57d0)](README.md)
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-c41e3a)](README_zh.md)
 
-LaTeX + BibTeX 学术写作技能包与流程说明：环境、搭骨架、写作契约、分节多轮协作、润色、引用（可选 Zotero）、文献对比表核对。
+面向 LaTeX + BibTeX 的学术写作技能，涵盖项目准备、写作契约、分节起草与润色、Zotero 选材、引文管理和文献对比表核对。
 
-**版本：** 1.2.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+**版本：** 1.3.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
 
 ## 安装
 
@@ -39,7 +39,7 @@ Windows PowerShell 的目标路径使用 "$HOME/.agents/skills/manuscript-writin
 | 处理引用 | Citation pass |
 | 段内论证顺序需重理 | Logic-chain reset，再另发一条 Mode A |
 
-全文编译时核对项目指定的引擎，引用工作需要时再配置 Zotero。评读粘贴的片段无需配置这些工具。
+依据文献起草正文时，先按小节查阅作者整理的 [Zotero 分类](modules/zotero.md)，对照原文核实关键论据，沿用已有 BibTeX 引用键。写回 Zotero 需有相应授权。全文编译时核对项目指定的引擎。仅评读粘贴的文字时无需配置这些工具。
 
 ### 模式
 

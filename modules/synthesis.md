@@ -2,6 +2,8 @@
 
 Use for substantive literature reviews and evidence-based framing. For bibliographic integration or a full audit follow [citation](citation.md). A synthesis request alone does not start an exhaustive citation audit.
 
+Before choosing evidence for a manuscript, follow [Zotero and manuscript references](zotero.md). Match the author's collections to the current headings and identify what each paper contributes.
+
 ## Choose evidence by function
 
 | Reader needs | Useful treatment |

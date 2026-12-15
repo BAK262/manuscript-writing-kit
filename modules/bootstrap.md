@@ -35,7 +35,7 @@ Only explicit author approval freezes the paper-wide abstract. Reconcile previou
 
 - Venue template (see [venue/](venue/) or project class file).
 - Main `.tex`, `references.bib`, copy [contract/contract-template.md](contract/contract-template.md) → `manuscript/WRITING_CONTRACT.md`; fill **§0** (paths, venue, style anchor, compatible kit version).
-- Confirm compile ([environment.md](environment.md)). Opening checklist: Cursor + PDF builds + §0 — Zotero optional until citation pass.
+- Confirm compile ([environment.md](environment.md)). Check [Zotero collections](zotero.md) when selecting literature for the first draft.
 
 ### 3. First draft
 

@@ -3,9 +3,9 @@
 [![English](https://img.shields.io/badge/lang-English-0b57d0)](README.md)
 [![简体中文](https://img.shields.io/badge/lang-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-c41e3a)](README_zh.md)
 
-Skill pack and playbook for LaTeX + BibTeX academic writing with a coding agent: environment, bootstrap, writing contract, multi-pass section work, polish, citation (optional Zotero), and literature-table checks.
+Academic writing with LaTeX and BibTeX, from manuscript setup and section drafting to Zotero literature selection, citation checks and literature tables.
 
-**Version:** 1.2.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.3.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
 ## Install
 
@@ -39,7 +39,7 @@ State the scope and desired outcome in your own words. Include the manuscript lo
 | Citations | Citation pass |
 | Local argument feels off | Logic-chain reset, then a second message for Mode A |
 
-For a full build, check the project engine. Set up Zotero if the citation workflow needs it. Excerpt review works without either tool.
+For literature-based drafts, check the author's [Zotero collections](modules/zotero.md) by subsection before selecting studies. Verify pivotal claims in original sources and reuse established BibTeX keys. Library changes require authorization. For a full build, check the project engine. Excerpt review works without either tool.
 
 ### Modes
 

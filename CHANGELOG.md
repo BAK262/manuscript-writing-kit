@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.3.0
+
+- Consult author-curated Zotero collections before literature-based drafting and verification.
+- Connect primary-source checks to stable manuscript citations and distinguish bibliography edits from authorized Zotero changes.
+
 ## 1.2.0
 
 - Allow implicit selection for academic writing and explicitly distinguish review, drafting, restructuring and local polish.

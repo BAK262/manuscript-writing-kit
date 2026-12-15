@@ -64,7 +64,7 @@ Policy · Zotero status · exact range · sentence worklist · tag placeholder v
 
 ## Phase 2 — Evidence
 
-Triple-pool when brief or A/B/TBD. Pools equal weight; reconcile union → dedupe → rank inside brief. Write only under temp; parent merges.
+For a brief or A/B/TBD, inspect [the matching Zotero collections](zotero.md) first, then reconcile the three pools under R3. Rank by support for the claim and fit to the brief, regardless of discovery source. Deduplicate by work and version. Write only under temp; parent merges.
 
 ## Decisions A–E
 

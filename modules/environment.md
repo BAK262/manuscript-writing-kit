@@ -34,9 +34,9 @@ Confirm the engine in the manuscript header or project README. IEEE IEEEtran dro
 
 Use **project-root relative** paths in agent instructions.
 
-## Zotero MCP (citation pool)
+## Zotero connection
 
-Configure when running [citation.md](citation.md) with the Zotero pool. See [zotero.md](zotero.md).
+For [literature work](zotero.md), check the host's live connector and active library with a read-only lookup. If using a desktop bridge, check the running client and local access as appropriate. For setup requests, verify the current host and connector documentation before configuring. Keep credentials and machine-specific settings out of manuscript files.
 
 ## Skill pack location
 
