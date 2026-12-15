@@ -6,13 +6,13 @@ description: >-
   multi-pass revision, Zotero citation integration, or manuscript
   verification. Use for manuscript-level workflows and explicit
   writing-contract requests.
-version: 1.1.2
+version: 1.1.3
 disable-model-invocation: true
 ---
 
 # Manuscript Writing Kit
 
-**v1.1.2** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.1.3** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Load this pack in the agent session (attach / `/manuscript-writing-kit` / host-equivalent). Read the listed module paths for the current intent before editing.
 
@@ -93,6 +93,6 @@ Unspecified polish mode → **A**.
 | [modules/zotero.md](modules/zotero.md) | Zotero MCP capabilities |
 | [modules/table-verify.md](modules/table-verify.md) | Table row verify |
 | [modules/venue/](modules/venue/) | Venue notes |
-| [examples/](examples/) | Synthetic examples (`example-contract`, `cite-briefs`, `session-ba`) |
+| [examples/](examples/) | Synthetic examples including [Chinese revision comparisons](examples/revision-judgment-zh.md) |
 | [prompts/request-templates.md](prompts/request-templates.md) | Request skeletons |
 | [CHANGELOG.md](CHANGELOG.md) | Version history |

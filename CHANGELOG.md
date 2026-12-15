@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.1.3
+
+- Add guidance on section purpose, evidence synthesis and interpreting author feedback.
+- Include five synthetic Chinese revision examples for selective use during editing.
+
 ## 1.1.2
 
 - README pair: `README.md` (English) + `README_zh.md` (Chinese) with language badges; clone-only install.

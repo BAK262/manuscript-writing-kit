@@ -5,7 +5,7 @@
 
 Skill pack and playbook for LaTeX + BibTeX academic writing with a coding agent: environment, bootstrap, writing contract, multi-pass section work, polish, citation (optional Zotero), and literature-table checks.
 
-**Version:** 1.1.2 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.1.3 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
 ## Install
 
@@ -118,7 +118,7 @@ List structural edits first; apply after confirmation.
 |------|------|
 | `SKILL.md` | Agent router (intent → modules) |
 | `modules/` | Environment, bootstrap, collaboration, contract, polish, citation, Zotero, table verify, venue |
-| `examples/` | Synthetic filled examples |
+| `examples/` | Synthetic examples, including [Chinese before-and-after revisions](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | Request skeletons |
 
 ## Files in your paper project

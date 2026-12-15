@@ -5,7 +5,7 @@
 
 LaTeX + BibTeX 学术写作技能包与流程说明：环境、搭骨架、写作契约、分节多轮协作、润色、引用（可选 Zotero）、文献对比表核对。
 
-**版本：** 1.1.2 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+**版本：** 1.1.3 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
 
 ## 安装
 
@@ -118,7 +118,7 @@ Mode B，范围 @main.tex Related Work。
 |------|------|
 | `SKILL.md` | Agent 按意图加载模块 |
 | `modules/` | 环境、bootstrap、协作、契约、润色、引用、Zotero、表核、venue |
-| `examples/` | 合成填写示例 |
+| `examples/` | 合成示例，包括[中文学术写作修改前后对照](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | 请求骨架 |
 
 ## 论文项目中的文件

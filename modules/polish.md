@@ -44,6 +44,20 @@ Mode A keeps claim polarity/strength, section order, paragraph roles, and claim�
 
 Scholarly venue-neutral diction; evidence-forward cadence; formal register; concision; lean verbs; controlled repetition; connectors only when needed; fix spelling/LaTeX/punctuation and list them; resolve dual readings or propose two candidates.
 
+## Argument and evidence
+
+Use these judgments within the selected mode. In Mode A, flag structural problems for review without changing the argument. Apply only the checks relevant to the passage.
+
+1. **Section purpose.** Identify what the reader already knows, what they should understand by the end, and what work belongs to the next section. A study may establish feasibility here and support a detailed comparison later.
+2. **Proportion.** Compare the opening, repeated transitions and conclusion with the paper’s actual questions. A vivid example or a well-developed dispute can accidentally become the apparent research objective. Give it the space and position its role warrants.
+3. **Reader orientation.** Introduce a central object before examining it from several angles. Establish its value as evidence accumulates. Close a section on a supported inference or an unresolved issue that the next section can develop.
+4. **Evidence synthesis.** Organize studies by what each adds, extends, qualifies or challenges. State the resulting judgment where readers need it. Check both that the evidence supports the inference and that the inference advances this section.
+5. **Inference limits.** Distinguish task conditions, observed outcomes, proposed mechanisms and the author’s synthesis. Preserve uncertainty, exceptions and relevant null results. A new application can test scope or combine traditions without implying that earlier work failed.
+6. **Level of detail.** Diagnose a thin passage first. Add support for an unsupported claim, a critical design detail for an ambiguous comparison, or synthesis for a list of findings. Use grouped citations for shared conclusions and unpack pivotal evidence enough to judge it.
+7. **Scholarly register.** Use established concepts when they sharpen meaning. Make transitions through a change in evidence, scope or explanation. Merge repeated claims, avoid invented chronology and prefer precise statements to strings of rhetorical questions. Preserve genuine research questions.
+
+For a difficult judgment about scope, synthesis, evidence strength, transitions or linked comments, read the matching case in [Chinese revision examples](../examples/revision-judgment-zh.md). Transfer the reasoning across languages and genres. Follow the manuscript’s voice and evidence.
+
 ## Citation touch during polish
 
 - Mode A: no move/add/remove `\cite{}` unless factual mismatch.

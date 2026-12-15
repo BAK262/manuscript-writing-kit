@@ -18,11 +18,17 @@ One section (or smaller range) at a time:
 
 **Exception (only):** user explicitly pastes the combined “Logic-chain reset then polish” template and accepts B-then-A in one turn — still **confirm structural edits before applying** if anything beyond the stated chain is proposed.
 
+## Interpret revisions as a whole
+
+**Feedback and scope.** Read related comments together before applying individual edits. Compare author revisions with the preceding draft and distinguish approved choices from suggestions. If several comments change the section’s purpose, revisit the affected claims, evidence, order and ending together. Use the existing mode and confirmation rules. Preserve accepted passages and flag any conflict outside the authorized scope.
+
+When a correction changes the logic, propose a revised outline from the available feedback. The author can refine it or supply their own. For an example, see [linked comments](../examples/revision-judgment-zh.md#case-5).
+
 ## Logic-chain reset
 
 When prose is smooth but wrong:
 
-1. Author writes plain chain: ¶1 does X → ¶2 does Y → ¶3 does Z.  
+1. Author supplies or endorses a plain chain: ¶1 does X → ¶2 does Y → ¶3 does Z.
 2. Agent applies chain (Mode B, confirm gate).  
 3. Separate Mode A polish (unless user invoked the combined exception above).
 
