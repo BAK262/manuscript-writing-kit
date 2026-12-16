@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.4.0
+
+- Add a chapter review sequence covering argument, evidence currency, level of detail and clause-level citation support.
+- Check that wording edits preserve paragraph function. Add Chinese examples of evidence grouping and concise transitions.
+
 ## 1.3.0
 
 - Consult author-curated Zotero collections before literature-based drafting and verification.

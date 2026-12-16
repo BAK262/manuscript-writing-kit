@@ -8,12 +8,12 @@ description: >-
   LaTeX/BibTeX workflows and citation verification. Skip ordinary
   correspondence, general research questions and unrelated code.
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.3.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.4.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
@@ -59,6 +59,8 @@ Use the closest row and combine rows when the task spans them. For project writi
 | IEEE compsoc journal format | [modules/venue/ieee-compsoc-journal.md](modules/venue/ieee-compsoc-journal.md) |
 | Cover / submission letter | Optional companion `nature-writing` (if absent: plain LaTeX letter) |
 | Extra Nature-leaning English | Optional companion `nature-polishing` (if absent: kit polish only) |
+
+For a literature review overhaul, apply the [review sequence](modules/synthesis.md#review-sequence) across the approved scope. For wording alone, use the [paragraph check](modules/polish.md#paragraph-check) within Mode A. Keep the author's settled claims and boundaries.
 
 ## Conflict order (steady-state)
 

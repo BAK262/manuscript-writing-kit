@@ -54,6 +54,15 @@ For [section reasoning](argument.md) and [evidence synthesis](synthesis.md), fol
 
 Read a matching [worked example](../examples/revision-judgment-zh.md) when useful. Transfer the judgment, not the example's subject matter.
 
+## Paragraph check
+
+1. Identify what each sentence contributes. A topic sentence can name a channel's distinctive contribution, a transition can connect findings, and a conclusion can state what the evidence warrants. These are substantive contributions even without new measurements or citations.
+2. In Chinese scholarly prose, compress conversational paraphrases and strings of embedded questions using established, precise terms. Keep necessary definitions and scope. Avoid substituting a dense list of nouns for an explicit relationship.
+3. Before deleting or replacing a sentence, compare the original and revised paragraphs with their neighbors. Does the revision answer the same question, preserve the contrast and leave the evidence attached to the same claim? If the reader loses a reason for the next paragraph, retain the sentence or restore its function. Cut a generic signpost when it adds nothing.
+4. Read the openings and endings together. A useful transition can also be the topic sentence. Remove duplicated setup, especially a question immediately repeated as the next opening. Preserve the author's effective phrasing when it already does this work.
+
+See [Chinese wording and paragraph function](../examples/revision-judgment-zh.md#case-7).
+
 ## Citation touch during polish
 
 - Mode A: no move/add/remove `\cite{}` unless factual mismatch.

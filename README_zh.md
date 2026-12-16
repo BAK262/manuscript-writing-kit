@@ -5,7 +5,9 @@
 
 面向 LaTeX + BibTeX 的学术写作技能，涵盖项目准备、写作契约、分节起草与润色、Zotero 选材、引文管理和文献对比表核对。
 
-**版本：** 1.3.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+**版本：** 1.4.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+
+全面修订文献综述时，按[综述流程](modules/synthesis.md#review-sequence)梳理章节论证、更新证据、按发现归纳并就近引证。局部润色时用[段落检查](modules/polish.md#paragraph-check)保留有实质作用的概括与衔接。
 
 ## 安装
 

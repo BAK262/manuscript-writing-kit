@@ -5,7 +5,9 @@
 
 Academic writing with LaTeX and BibTeX, from manuscript setup and section drafting to Zotero literature selection, citation checks and literature tables.
 
-**Version:** 1.3.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.4.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+
+For chapter revisions, use the [review sequence](modules/synthesis.md#review-sequence) to check the argument, update evidence and group citations by finding. The [paragraph check](modules/polish.md#paragraph-check) preserves substantive transitions during wording edits.
 
 ## Install
 
