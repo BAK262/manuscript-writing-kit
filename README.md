@@ -5,7 +5,9 @@
 
 Academic writing with LaTeX and BibTeX, from manuscript setup and section drafting to Zotero literature selection, citation checks and literature tables.
 
-**Version:** 1.8.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+[Cases 13–17](examples/revision-judgment-zh.md#case-13) illustrate how the scientific question guides a review's opening, the choice of evidence and the limits of inference.
+
+**Version:** 1.9.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
 During [citation verification](modules/citation.md#evidence-queue), dispatch independent tasks as slots open. The parent checks gaps, reconciles evidence across paragraphs and integrates approved changes.
 
@@ -99,7 +101,7 @@ List structural edits first; apply after confirmation.
 | `SKILL.md` | Agent router (intent → modules) |
 | `modules/` | Environment, bootstrap, collaboration, contract, polish, citation, Zotero, table verify, venue |
 | Writing guidance | [Argument](modules/argument.md) · [Evidence synthesis](modules/synthesis.md) · [Polish](modules/polish.md) |
-| `examples/` | Synthetic examples, including [Chinese before-and-after revisions](examples/revision-judgment-zh.md) |
+| `examples/` | Worked examples, including [Chinese before-and-after revisions](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | Request skeletons |
 
 ## Files in your paper project

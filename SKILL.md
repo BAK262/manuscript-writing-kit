@@ -8,12 +8,12 @@ description: >-
   LaTeX/BibTeX workflows and citation verification. Skip ordinary
   correspondence, general research questions and unrelated code.
 metadata:
-  version: "1.8.0"
+  version: "1.9.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.8.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.9.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
@@ -60,7 +60,7 @@ Use the closest row and combine rows when the task spans them. For project writi
 | Cover / submission letter | Optional companion `nature-writing` (if absent: plain LaTeX letter) |
 | Extra Nature-leaning English | Optional companion `nature-polishing` (if absent: kit polish only) |
 
-For new literature reviews and substantive rewrites, [study the field](modules/synthesis.md#understand-the-field) before settling the outline. Organize the [review sequence](modules/synthesis.md#review-sequence) around what research has established and where interpretations differ. For a full rewrite or new review, default to [staged drafting](modules/synthesis.md#staged-drafting) unless the author specifies another workflow. In an uncited review, synthesize the field without examples or individual study accounts. Consult original sources throughout. Consider representative studies only during citation integration. For wording alone, use the [paragraph check](modules/polish.md#paragraph-check) within Mode A. Keep the author's settled claims and boundaries.
+When a model outcome or measure could obscure the scientific question, [clarify its role](modules/argument.md#identify-the-scientific-question) before organizing the evidence. For new literature reviews and substantive rewrites, [study the field](modules/synthesis.md#understand-the-field) before settling the outline. Organize the [review sequence](modules/synthesis.md#review-sequence) around what research has established and where interpretations differ. For a full rewrite or new review, default to [staged drafting](modules/synthesis.md#staged-drafting) unless the author specifies another workflow. In an uncited review, synthesize the field without examples or individual study accounts. Consult original sources throughout. Consider representative studies only during citation integration. For wording alone, use the [paragraph check](modules/polish.md#paragraph-check) within Mode A. Keep the author's settled claims and boundaries.
 
 ## Conflict order (steady-state)
 
@@ -98,6 +98,6 @@ Infer scope from the request. Default to A only for unspecified polish. Drafting
 | [modules/zotero.md](modules/zotero.md) | Collection discovery, evidence checks, bibliographies and scoped library changes |
 | [modules/table-verify.md](modules/table-verify.md) | Table row verify |
 | [modules/venue/](modules/venue/) | Venue notes |
-| [examples/](examples/) | Synthetic examples including [Chinese revision comparisons](examples/revision-judgment-zh.md) |
+| [examples/](examples/) | Worked examples including [Chinese revision comparisons](examples/revision-judgment-zh.md) |
 | [prompts/request-templates.md](prompts/request-templates.md) | Request skeletons |
 | [CHANGELOG.md](CHANGELOG.md) | Version history |

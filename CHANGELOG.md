@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.9.0
+
+- Distinguish scientific aims from model outcomes and give claim-led and inductive reviews different opening strategies.
+- Check the relevance and transfer of indirect evidence, including missing links in cross-study conclusions.
+- Refine title and sentence checks. Add Chinese cases 13–17 drawn from review revisions and a teaching example.
+
 ## 1.8.0
 
 - Check that the body follows the distinctions introduced at the opening. Make shifts in comparison explicit and distinguish useful callbacks from repetition.

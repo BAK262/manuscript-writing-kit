@@ -29,7 +29,7 @@ Before choosing the main line of a new review or rebuilding an existing one:
 For a new review or full rewrite, use this sequence by default. Respect direct requests for a cited draft, an already approved plan, selected stages or another delivery format. Read-only reviews, targeted evidence updates and local polish retain their own scope.
 
 1. Complete the field reading and organize the claims before drafting. Apply existing structural approval rules once. Approval of an outline covers that outline.
-2. **Uncited review.** Build a complete field-level argument in the author's register. Consult classic and current original papers before and during composition. Synthesize findings, meaningful contrasts, disagreements, null results and the conditions that change interpretation. Keep the evidence traceable [outside the prose](zotero.md#verify-the-evidence).
+2. **Uncited review.** Build a complete field-level argument in the author's register. Keep the distinction between reported findings and proposed inferences visible in the wording even before references are added. Consult classic and current original papers before and during composition. Synthesize findings, meaningful contrasts, disagreements, null results and the conditions that change interpretation. Keep the evidence traceable [outside the prose](zotero.md#verify-the-evidence).
    - No examples. Exclude hypothetical scenarios, illustrative cases and individual study accounts, including anonymous descriptions of a sample, procedure or result used to illustrate a point. Removing a lead-in or author name does not turn an example into synthesis.
    - Omit citation commands, author–year attribution, source lists and placeholders. Preserve citations in existing text unless authorized to replace it.
    - Read each paragraph for the scientific judgment it establishes. Recast case-led passages around what the evidence supports. When only a single source supports a claim, keep its narrow scope. Never inflate it into agreement across the field.
@@ -48,13 +48,19 @@ For a new review or full rewrite, use this sequence by default. Respect direct r
 
 When evidence feels thin, diagnose missing support, insufficient design detail, or a missing inference. Add only what solves that problem. The same paper can demonstrate feasibility here and support a detailed mechanism argument elsewhere.
 
+### Weight and transfer of evidence
+
+When relevant literatures differ in size, allocate space by the importance of each claim to the section and the explanation readers need to assess it. A central question with little direct evidence may warrant careful theoretical treatment. Describe the limits of support and give consequential competing accounts enough space even when they complicate the manuscript's rationale.
+
+For evidence borrowed across domains, identify the comparison actually tested, the shared proposition and the assumption needed to transfer it. A method may be feasible in both settings while the populations, outcomes or mechanisms differ. Use indirect evidence for the specific inference it supports. Omit a parallel based only on similar terminology or equipment. See [Case 16](../examples/revision-judgment-zh.md#case-16).
+
 ## Compose the synthesis
 
 When reviewing methods, group findings by the question each comparison answers. In a cited draft, a representative study can share a paragraph with the method it illustrates. Explain the comparison, retain the key result and state what it establishes. Give a study its own paragraph when a distinct inference warrants the space. See [Case 12](../examples/revision-judgment-zh.md#case-12).
 
 - Group findings by convergence, extension, qualification or conflict. Make the contribution of each evidence group clear. During citation integration, reserve individual study accounts for decisive designs, instructive contrasts or limits that a summary would obscure. Let the evidence determine whether any progression exists.
 - Alternate concrete evidence with brief judgments where readers need orientation. Each judgment must follow from the source and advance the section. Avoid forcing a link to the author's design after every study.
-- Preserve the distinctions between manipulation and inferred process, measured association and mechanism, group difference and interaction, feasibility and demonstrated generalization. When studies use adjacent tasks, state what transfers and what remains open.
+- Preserve the distinctions between manipulation and inferred process, measured association and mechanism, group difference and interaction, feasibility and demonstrated generalization.
 - Close on a substantive judgment. Identify a genuine limit, a comparison now possible or the theoretical question the evidence leaves open. Never invent a gap to justify a chosen design.
 
 ## Bind evidence to prose
@@ -71,6 +77,7 @@ See the Chinese examples on [grouped citations](../examples/revision-judgment-zh
 - Read the opening and each paragraph's main claim. Replace empty statements about progress with the specific earlier view, new finding and consequence, or state the current understanding directly. A historical opening needs evidence for the history and a reason to begin there.
 - For cited prose, mentally remove the most memorable study. The section's question should still justify the order and relative space given to its topics. Then test each digression. If removing it leaves the judgment, its support and its limits intact, consider cutting it even if the study is prominent or already verified. Preserve controls and contrary results that change the inference.
 - Read without author names. If only a series of procedures remains, synthesize the results. If only definitions, conditional predictions or descriptions of possible analyses remain, recover what studies actually found, including disagreement and uncertainty. Neither check calls for deleting useful topic sentences.
+- When findings from different studies form a chain, check which links were tested together. Distinguish observed relations, the synthesis they support, a proposed explanation and any remaining test. Show the relevant boundary where it changes the inference. Avoid a stock gap sentence in each paragraph. See [Case 17](../examples/revision-judgment-zh.md#case-17).
 - End with the strongest warranted judgment. A research question follows from a specific unresolved issue. Avoid turning every paragraph into a rationale for the manuscript's own design.
 
 See [Chinese examples of synthesis](../examples/revision-judgment-zh.md#case-8) and [topic selection](../examples/revision-judgment-zh.md#case-9).

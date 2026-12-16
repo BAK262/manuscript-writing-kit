@@ -88,6 +88,8 @@ For a brief or A/B/TBD, inspect [the matching Zotero collections](zotero.md) fir
 
 Ledger fields: `id, location, snippet, tag, decision, pools, keys, brief_status, rationale` (+ `tier`). Link supporting locations and recheck status to the relevant rows.
 
+For a synthesis spanning multiple sources, check the opening claim as closely as the supporting details. Map each cited finding to the clause it supports. If a conclusion requires an additional assumption, verify that the text makes the inference identifiable and the citations support its premises. Flag an unsupported leap in the existing ledger, including in citation-only work. Preserve frozen wording and report the issue within scope. See [Case 17](../examples/revision-judgment-zh.md#case-17).
+
 ## Completion report
 
 Scope, actual tier and task counts, retries or inline checks, sentence and placeholder ledgers, integration decisions, evidence gaps and verification results.

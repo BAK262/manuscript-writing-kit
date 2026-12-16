@@ -5,7 +5,9 @@
 
 面向 LaTeX + BibTeX 的学术写作技能，涵盖项目准备、写作契约、分节起草与润色、Zotero 选材、引文管理和文献对比表核对。
 
-**版本：** 1.8.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+[示例 13–17](examples/revision-judgment-zh.md#case-13) 结合情绪表达研究的写作实践，说明科学问题如何影响综述开篇、证据取舍和推论范围。
+
+**版本：** 1.9.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
 
 [引文核查](modules/citation.md#evidence-queue)按可用并发名额动态派发任务。子代理逐句返回证据，主代理复核缺口、协调跨段引用和代表性研究的取舍，统一修改正文与BibTeX 文件。
 
@@ -99,7 +101,7 @@ Mode B，范围 @main.tex Related Work。
 | `SKILL.md` | Agent 按意图加载模块 |
 | `modules/` | 环境、bootstrap、协作、契约、润色、引用、Zotero、表核、venue |
 | 写作指导 | [章节论证](modules/argument.md) · [文献综合](modules/synthesis.md) · [润色](modules/polish.md) |
-| `examples/` | 合成示例，包括[中文学术写作修改前后对照](examples/revision-judgment-zh.md) |
+| `examples/` | 写作示例，包括[中文学术写作修改前后对照](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | 请求骨架 |
 
 ## 论文项目中的文件
