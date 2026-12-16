@@ -5,7 +5,7 @@
 
 Academic writing with LaTeX and BibTeX, from manuscript setup and section drafting to Zotero literature selection, citation checks and literature tables.
 
-**Version:** 1.7.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.8.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
 During [citation verification](modules/citation.md#evidence-queue), dispatch independent tasks as slots open. The parent checks gaps, reconciles evidence across paragraphs and integrates approved changes.
 

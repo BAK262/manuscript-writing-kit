@@ -43,11 +43,14 @@ For a new review or full rewrite, use this sequence by default. Respect direct r
 | Orientation | Define the concept and locate the research tradition. Cite a review for the broad claim. |
 | A reason to accept the claim | Synthesize the relevant comparison and finding. Reserve descriptions of individual studies for the citation stage. |
 | Scope and uncertainty | Contrast conditions, populations, timescales or outcomes. Keep exceptions and consequential null results. |
+| Suitability of a method | Connect what the method preserves or measures to the comparison the question requires. Keep constraints that change feasibility or interpretation here. Reserve implementation details for Methods. |
 | A new inference | Identify what is shared across studies and where the author's inference begins. A precedent for a task does not establish a standard label or taxonomy. |
 
 When evidence feels thin, diagnose missing support, insufficient design detail, or a missing inference. Add only what solves that problem. The same paper can demonstrate feasibility here and support a detailed mechanism argument elsewhere.
 
 ## Compose the synthesis
+
+When reviewing methods, group findings by the question each comparison answers. In a cited draft, a representative study can share a paragraph with the method it illustrates. Explain the comparison, retain the key result and state what it establishes. Give a study its own paragraph when a distinct inference warrants the space. See [Case 12](../examples/revision-judgment-zh.md#case-12).
 
 - Group findings by convergence, extension, qualification or conflict. Make the contribution of each evidence group clear. During citation integration, reserve individual study accounts for decisive designs, instructive contrasts or limits that a summary would obscure. Let the evidence determine whether any progression exists.
 - Alternate concrete evidence with brief judgments where readers need orientation. Each judgment must follow from the source and advance the section. Avoid forcing a link to the author's design after every study.
@@ -66,7 +69,7 @@ See the Chinese examples on [grouped citations](../examples/revision-judgment-zh
 ## Test the argument
 
 - Read the opening and each paragraph's main claim. Replace empty statements about progress with the specific earlier view, new finding and consequence, or state the current understanding directly. A historical opening needs evidence for the history and a reason to begin there.
-- For cited prose, mentally remove the most memorable study or example. The section's question should still justify the order and relative space given to its topics. Reduce side branches introduced solely to accommodate an example. Give a peripheral topic room when it changes the interpretation. Reserve later sections' central comparisons for those sections.
+- For cited prose, mentally remove the most memorable study. The section's question should still justify the order and relative space given to its topics. Then test each digression. If removing it leaves the judgment, its support and its limits intact, consider cutting it even if the study is prominent or already verified. Preserve controls and contrary results that change the inference.
 - Read without author names. If only a series of procedures remains, synthesize the results. If only definitions, conditional predictions or descriptions of possible analyses remain, recover what studies actually found, including disagreement and uncertainty. Neither check calls for deleting useful topic sentences.
 - End with the strongest warranted judgment. A research question follows from a specific unresolved issue. Avoid turning every paragraph into a rationale for the manuscript's own design.
 

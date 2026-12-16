@@ -22,6 +22,8 @@ One section (or smaller range) at a time:
 
 ## Interpret revisions as a whole
 
+When asked to learn from an author's revision, compare the latest author text with the actual preceding draft. Identify what survived as well as what moved, changed or disappeared. For each transferable choice, explain when it helps and what inference it makes easier. Reconsider earlier advice when the author kept a passage you proposed cutting. Distinguish observed edits from inferred motives. An omission alone does not establish a general prohibition, a change of research plan or approval of the underlying evidence.
+
 **Feedback and scope.** Read related comments together before applying individual edits. Compare author revisions with the preceding draft and distinguish approved choices from suggestions. If several comments change the section’s purpose, revisit the affected claims, evidence, order and ending together. Use the existing mode and confirmation rules. Preserve accepted passages and flag any conflict outside the authorized scope.
 
 When a correction changes the logic, propose a revised outline from the available feedback. The author can refine it or supply their own. For an example, see [linked comments](../examples/revision-judgment-zh.md#case-5).

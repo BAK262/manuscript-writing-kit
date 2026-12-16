@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.8.0
+
+- Check that the body follows the distinctions introduced at the opening. Make shifts in comparison explicit and distinguish useful callbacks from repetition.
+- Select method details and representative findings by the inference they support. Add three Chinese examples and guidance for learning from author edits.
+
 ## 1.7.0
 
 - Schedule citation checks as worker slots open. Specify context, evidence returns, targeted retries and parent review across paragraphs.

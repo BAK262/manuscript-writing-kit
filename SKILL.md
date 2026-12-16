@@ -8,12 +8,12 @@ description: >-
   LaTeX/BibTeX workflows and citation verification. Skip ordinary
   correspondence, general research questions and unrelated code.
 metadata:
-  version: "1.7.0"
+  version: "1.8.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.7.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.8.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
