@@ -4,12 +4,34 @@ Use for substantive literature reviews and evidence-based framing. For bibliogra
 
 Before choosing evidence for a manuscript, follow [Zotero and manuscript references](zotero.md). Match the author's collections to the current headings and identify what each paper contributes.
 
+## Purpose
+
+A literature review explains how a research community has come to understand a scientific problem. Organize the account around that understanding. Readers should be able to identify the main explanations, the observations and comparisons supporting them, what subsequent work added or challenged, the limits of agreement and the questions still open. These are criteria for the whole account. Adapt their order and emphasis to the question.
+
+## Understand the field
+
+Before choosing the main line of a new review or rebuilding an existing one:
+
+1. Establish the manuscript's question, scope, approved decisions and relevant neighboring sections. Treat an unapproved outline as provisional. Follow the author's source restrictions and the [collection workflow](zotero.md).
+2. Read recent, directly relevant high-quality reviews. Compare their central claims, conceptual distinctions, organizing logic, evidence standards and disagreements. Check how the strongest accounts handle counterexamples. Explain apparent conflicts through differences in constructs, samples, tasks or measures where supported. Distinguish genuine theoretical disputes from unlike comparisons.
+3. Check pivotal claims in primary studies, including work published after the reviews' search cutoffs. Record source locations in working context. Disclose gaps such as abstract-only access. If no suitable synthesis exists, reconstruct the debate from the available primary evidence and mark the limits of coverage.
+4. Independently choose the line of argument that best explains the evidence for this manuscript. Borrow useful distinctions, while questioning the review authors' selection and ordering. Respect an approved structure and flag conflicts. Avoid inventing a historical progression from publication dates.
+
 ## Review sequence
 
 1. **Recover the argument.** Read the neighboring sections and the approved style anchor. Identify the judgment each subsection should establish, its contribution to the chapter and what belongs later. Read paragraph openings and conclusions in sequence. Preserve a working order. When a section runs long, check for competing questions and changes of explanatory level before shortening sentences.
 2. **Check coverage by claim.** For each central claim, identify direct support, boundary conditions and contrary findings. For a current empirical review, actively seek relevant primary studies from the latest five publication years, including the current year, alongside foundational work and syntheses. Respect the author's cutoff and historical scope. Age alone neither validates nor disqualifies a study. Avoid citation quotas. If recent direct evidence is scarce, qualify the claim and disclose any search limits.
 3. **Choose the level of detail.** Keep facts that change the inference. A review of a paradigm may need the task, comparison and analysis that made a classic result interpretable. A review of a behavioral pattern may need only that result and its conditions. Omit a technical detour when its removal leaves the reader's judgment intact. Preserve the comparisons needed to evaluate uncertainty.
 4. **Write and reread.** Synthesize by finding, then apply the [paragraph check](polish.md#paragraph-check). For a chapter, read across subsection boundaries once more for duplicated evidence, inconsistent terms or claims, and missing steps. Use these checks internally unless the author asks for a separate audit. Follow the existing approval rules for structural changes.
+
+## Staged drafting
+
+For a new review or full rewrite, use this sequence by default. Respect direct requests for a cited draft, an already approved plan, selected stages or another delivery format. Read-only reviews, targeted evidence updates and local polish retain their own scope.
+
+1. Complete the field reading and organize the claims before drafting. Apply existing structural approval rules once. Approval of an outline covers that outline.
+2. Write connected prose in the author's register, using your own synthesis. In the uncited draft omit citation commands, author–year attribution, source lists and citation placeholders. Preserve concrete findings, informative comparisons, rival interpretations and necessary qualifications. Keep source traceability outside the prose per [verification guidance](zotero.md#verify-the-evidence). Do not strip citations from an existing manuscript without authorization to replace that text.
+3. Deliver the complete argument for the author's review. Unless the citation pass is already authorized for this stage, wait for confirmation of the content and logic before inserting references. An explicit request to wait always governs.
+4. Once approved, recheck support claim by claim, add citations at the appropriate granularity and verify the bibliography and build. Narrow unsupported statements or flag consequential revisions under the existing edit modes. Approval of prose cannot validate a claim.
 
 ## Choose evidence by function
 
@@ -37,6 +59,15 @@ When evidence feels thin, diagnose missing support, insufficient design detail, 
 - Where several interpretations fit, choose the supported one most relevant to the subsection. Explain its implication before moving on. Let a remaining question follow from established concepts and introduce a new paradigm where it will be examined. Avoid a string of rhetorical questions or a required summary after every study.
 
 See the Chinese examples on [grouped citations](../examples/revision-judgment-zh.md#case-6) and [preserving the point](../examples/revision-judgment-zh.md#case-7).
+
+## Test the argument
+
+- Read the opening and each paragraph's main claim. Replace empty statements about progress with the specific earlier view, new finding and consequence, or state the current understanding directly. A historical opening needs evidence for the history and a reason to begin there.
+- Mentally remove the most memorable study or example. The section's question should still justify the order and relative space given to its topics. Reduce side branches introduced solely to accommodate an example. Give a peripheral topic room when it changes the interpretation. Reserve later sections' central comparisons for those sections.
+- Read without author names. If only a series of procedures remains, synthesize the results. If only definitions, conditional predictions or descriptions of possible analyses remain, recover what studies actually found, including disagreement and uncertainty. Neither check calls for deleting useful topic sentences.
+- End with the strongest warranted judgment. A research question follows from a specific unresolved issue. Avoid turning every paragraph into a rationale for the manuscript's own design.
+
+See [Chinese examples of synthesis](../examples/revision-judgment-zh.md#case-8) and [topic selection](../examples/revision-judgment-zh.md#case-9).
 
 ## Before delivery
 

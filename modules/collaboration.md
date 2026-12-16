@@ -4,6 +4,8 @@ Quality lives in **how** each section is worked.
 
 ## Multi-pass per section
 
+For a new literature review or full rewrite, follow [staged drafting](synthesis.md#staged-drafting). Read the evidence before proposing the structure. Pass 3 below concerns citation placement and verification. In a staged review, the author reviews the complete uncited prose before that pass unless they request a different workflow.
+
 One section (or smaller range) at a time:
 
 | Pass | Lead | Mode | Goal |

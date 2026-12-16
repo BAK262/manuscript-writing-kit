@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.5.0
+
+- Define literature reviews around evolving knowledge, competing explanations and evidence limits.
+- Compare recent reviews before outlining. Separate source-grounded drafting from citation placement for new reviews and full rewrites.
+- Add Chinese examples and checks for study lists, speculative prose and example-driven structure.
+
 ## 1.4.0
 
 - Add a chapter review sequence covering argument, evidence currency, level of detail and clause-level citation support.
