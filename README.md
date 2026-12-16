@@ -5,9 +5,9 @@
 
 Academic writing with LaTeX and BibTeX, from manuscript setup and section drafting to Zotero literature selection, citation checks and literature tables.
 
-[Cases 13–17](examples/revision-judgment-zh.md#case-13) illustrate how the scientific question guides a review's opening, the choice of evidence and the limits of inference.
+[Cases 13–17](examples/revision-judgment-zh.md#case-13) illustrate how the scientific question guides the organization of evidence and the limits of inference.
 
-**Version:** 1.9.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.10.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
 During [citation verification](modules/citation.md#evidence-queue), dispatch independent tasks as slots open. The parent checks gaps, reconciles evidence across paragraphs and integrates approved changes.
 

@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 1.10.0
+
+- Base structural choices on the scientific question, reader context and evidence. Keep local revision decisions scoped to their project.
+- Check shifts in the unit of analysis, prediction conditions and evidential support. Refine grouped citations, qualifications and the treatment of proposed implications.
+- Revise Chinese examples to show how different contexts warrant different choices.
+
 ## 1.9.0
 
 - Distinguish scientific aims from model outcomes and give claim-led and inductive reviews different opening strategies.

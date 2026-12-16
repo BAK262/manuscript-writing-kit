@@ -19,7 +19,7 @@ Before choosing the main line of a new review or rebuilding an existing one:
 
 ## Review sequence
 
-1. **Recover the argument.** Read the neighboring sections and the approved style anchor. Identify the judgment each subsection should establish, its contribution to the chapter and what belongs later. Read paragraph openings and conclusions in sequence. Preserve a working order. When a section runs long, check for competing questions and changes of explanatory level before shortening sentences.
+1. **Recover the argument.** Read the neighboring sections and the approved style anchor. Identify the judgment each subsection should establish, its contribution to the chapter and what belongs later. Trace how each comparison contributes to the argument. Preserve an order that works. When a section runs long, check for competing questions and changes of explanatory level before shortening sentences.
 2. **Check coverage by claim.** For each central claim, identify direct support, boundary conditions and contrary findings. For a current empirical review, actively seek relevant primary studies from the latest five publication years, including the current year, alongside foundational work and syntheses. Respect the author's cutoff and historical scope. Age alone neither validates nor disqualifies a study. Avoid citation quotas. If recent direct evidence is scarce, qualify the claim and disclose any search limits.
 3. **Choose the level of detail.** Keep facts that change the inference. A review of a paradigm may need the task, comparison and analysis that made a classic result interpretable. A review of a behavioral pattern may need only that result and its conditions. Omit a technical detour when its removal leaves the reader's judgment intact. Preserve the comparisons needed to evaluate uncertainty.
 4. **Write and reread.** Synthesize by finding, then apply the [paragraph check](polish.md#paragraph-check). For a chapter, read across subsection boundaries once more for duplicated evidence, inconsistent terms or claims, and missing steps. Use these checks internally unless the author asks for a separate audit. Follow the existing approval rules for structural changes.
@@ -59,9 +59,9 @@ For evidence borrowed across domains, identify the comparison actually tested, t
 When reviewing methods, group findings by the question each comparison answers. In a cited draft, a representative study can share a paragraph with the method it illustrates. Explain the comparison, retain the key result and state what it establishes. Give a study its own paragraph when a distinct inference warrants the space. See [Case 12](../examples/revision-judgment-zh.md#case-12).
 
 - Group findings by convergence, extension, qualification or conflict. Make the contribution of each evidence group clear. During citation integration, reserve individual study accounts for decisive designs, instructive contrasts or limits that a summary would obscure. Let the evidence determine whether any progression exists.
-- Alternate concrete evidence with brief judgments where readers need orientation. Each judgment must follow from the source and advance the section. Avoid forcing a link to the author's design after every study.
-- Preserve the distinctions between manipulation and inferred process, measured association and mechanism, group difference and interaction, feasibility and demonstrated generalization.
-- Close on a substantive judgment. Identify a genuine limit, a comparison now possible or the theoretical question the evidence leaves open. Never invent a gap to justify a chosen design.
+- Use brief judgments where readers need help relating findings. Each judgment must follow from the source and advance the section. Avoid forcing a link to the author's design after every study.
+- Distinguish assigned conditions or instructions, participants' reports, observed behavior and external judgments when they bear on the inference. State the basis for treating a measure as evidence of an underlying process. Preserve distinctions between association and mechanism, group difference and interaction, feasibility and demonstrated generalization.
+- When a theoretical implication advances the review, explain which observations motivate it, what it would help explain and which part remains a proposal. A focused review may establish a distinction or consolidate a finding without proposing future work.
 
 ## Bind evidence to prose
 
@@ -78,7 +78,7 @@ See the Chinese examples on [grouped citations](../examples/revision-judgment-zh
 - For cited prose, mentally remove the most memorable study. The section's question should still justify the order and relative space given to its topics. Then test each digression. If removing it leaves the judgment, its support and its limits intact, consider cutting it even if the study is prominent or already verified. Preserve controls and contrary results that change the inference.
 - Read without author names. If only a series of procedures remains, synthesize the results. If only definitions, conditional predictions or descriptions of possible analyses remain, recover what studies actually found, including disagreement and uncertainty. Neither check calls for deleting useful topic sentences.
 - When findings from different studies form a chain, check which links were tested together. Distinguish observed relations, the synthesis they support, a proposed explanation and any remaining test. Show the relevant boundary where it changes the inference. Avoid a stock gap sentence in each paragraph. See [Case 17](../examples/revision-judgment-zh.md#case-17).
-- End with the strongest warranted judgment. A research question follows from a specific unresolved issue. Avoid turning every paragraph into a rationale for the manuscript's own design.
+- Check that the account supports its strongest judgment. Ground any proposed research question in a genuine unresolved issue. Avoid turning every paragraph into a rationale for the manuscript's own design.
 
 See [Chinese examples of synthesis](../examples/revision-judgment-zh.md#case-8) and [topic selection](../examples/revision-judgment-zh.md#case-9).
 

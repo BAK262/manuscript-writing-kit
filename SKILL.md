@@ -8,12 +8,12 @@ description: >-
   LaTeX/BibTeX workflows and citation verification. Skip ordinary
   correspondence, general research questions and unrelated code.
 metadata:
-  version: "1.9.0"
+  version: "1.10.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.9.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.10.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
@@ -36,7 +36,7 @@ Guides: [README.md](README.md) · [README_zh.md](README_zh.md)
 | Master `.bib` | Beside `.tex` or `\bibliography{}` / `\addbibresource{}` |
 | Frozen abstract | `\begin{abstract}...\end{abstract}` |
 
-Kit = framework + template + examples. **Paper story lives in the project contract.**
+Use the modules as criteria for judgment. Let the scientific purpose, reader's needs and evidence determine the form. Examples illustrate choices under particular conditions. Keep manuscript-specific structures and author decisions in the project contract.
 
 ## Routing protocol
 

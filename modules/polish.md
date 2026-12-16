@@ -60,7 +60,7 @@ When a heading is in scope, read it with the opening. If shortening it obscures 
 
 ## Paragraph check
 
-When a link feels implicit, first articulate it privately in plain words. Name what stays constant and what changes across the two claims. If doing so exposes a missing premise, supply it from the evidence or flag the gap within the current edit mode. In Chinese, repeated “还” can hide a shift in object, comparison or level of explanation. Put the new subject or contrast in the topic sentence. Keep a simple connector when it expresses the relationship accurately.
+When a link feels implicit, first articulate it privately in plain words. Name what stays constant and what changes across the two claims. If doing so exposes a missing premise, supply it from the evidence or flag the gap within the current edit mode. In Chinese, repeated “还” can hide a shift in object, comparison or level of explanation. Make the change clear where readers need it. Keep a simple connector when it expresses the relationship accurately.
 
 1. Before cutting apparent repetition, state the inference each occurrence supports. A finding may establish feasibility in one paragraph and explain suitability for a specific question in the next. Retain the link and trim repeated setup. If both passages do the same work, keep the clearer one within scope. See [Case 11](../examples/revision-judgment-zh.md#case-11).
 2. In Chinese scholarly prose, compress conversational paraphrases and strings of embedded questions using established, precise terms. Keep necessary definitions and scope. Avoid substituting a dense list of nouns for an explicit relationship.
@@ -68,6 +68,8 @@ When a link feels implicit, first articulate it privately in plain words. Name w
 4. Read the openings and endings together. A useful transition can also be the topic sentence. Remove duplicated setup, especially a question immediately repeated as the next opening. Preserve the author's effective phrasing when it already does this work.
 
 See [Chinese wording and paragraph function](../examples/revision-judgment-zh.md#case-7).
+
+For a qualification, identify the claim it limits and the mistaken inference it prevents. Preserve conditions, contrary findings and uncertainty that affect interpretation. Cut a rebuttal to an objection the text gives readers no reason to raise.
 
 Even a unique sentence can add little. Try removing an explanation. Can the intended reader still recover the finding, its meaning, the premise for the next step and any consequential limitation? Compress self-evident steps. Spell out the premise where a change of measure, population or explanatory level affects the inference. Keep operational details here only if they affect interpretation or the passage is itself about methods. See [Case 15](../examples/revision-judgment-zh.md#case-15).
 
