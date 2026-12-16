@@ -5,7 +5,9 @@
 
 面向 LaTeX + BibTeX 的学术写作技能，涵盖项目准备、写作契约、分节起草与润色、Zotero 选材、引文管理和文献对比表核对。
 
-**版本：** 1.6.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+**版本：** 1.7.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+
+[引文核查](modules/citation.md#evidence-queue)按可用并发名额动态派发任务。子代理逐句返回证据，主代理复核缺口、协调跨段引用和代表性研究的取舍，统一修改正文与BibTeX 文件。
 
 综述围绕学界对科学问题的认识展开。新写或整体重写时，先比较近期综述，在写作前和写作中查阅经典与前沿研究原文。默认[分阶段成稿](modules/synthesis.md#staged-drafting)。无引文阶段完成领域层面的知识综合与论证构建，禁止举例，包括假想情境、具体案例及匿名介绍单篇研究。保留实证结论、分歧及必要条件。作者确认后逐项核证、插入引文，此时才根据上下文决定是否有必要介绍代表性研究。作者明确要求直接交带引文稿时按其要求执行。
 

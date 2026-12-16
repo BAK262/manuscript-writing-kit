@@ -80,7 +80,7 @@ Parallelism: full | batched | inline (default: full if subagents work, else inli
 
 ```text
 manuscript-writing-kit citation on @[main.tex] [SECTION or Lxxx–Lyyy].
-Honor every 【cite:…】 brief. Report ledger + parallelism tier.
+Honor every 【cite:…】 brief. Use the evidence queue. Report the ledger, actual tier, rechecks and open gaps.
 ```
 
 ## Table verify

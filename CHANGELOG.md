@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 1.7.0
+
+- Schedule citation checks as worker slots open. Specify context, evidence returns, targeted retries and parent review across paragraphs.
+
 ## 1.6.0
 
 - Require example-free field synthesis during uncited review drafting. Consult original studies throughout and defer optional study descriptions to citation integration.

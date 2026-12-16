@@ -39,11 +39,11 @@ flowchart LR
 
 | Tier | When | Behavior |
 |------|------|----------|
-| **full** | Default when Task/subagents work; ≤30 sentences → one agent/sentence; >30 → one agent/paragraph | Max parallelism |
+| **full** | Default when delegation is available and authorized | Up to 30 sentences, one task per sentence. Above 30, one per paragraph. |
 | **batched** | Large scope or cost control | Groups of ~8 sentences per subagent (still one ledger row per sentence) |
 | **inline** | No subagent/Task tool; user asks dry-run; or full failed | Parent runs Phase 2 sequentially; report `tier: inline` |
 
-User may set tier in the request or contract §0 (`Citation parallelism`). Unspecified → try **full**, else **inline** (do not abort the pass).
+Honor the author's tier and requested unit of work, then contract §0 (`Citation parallelism`). Otherwise use **full** when authorized and available, **inline** for dry runs or when delegation is unavailable. A slot limit changes concurrency, not task size. Record any fallback and its reason.
 
 ## Inputs
 
@@ -68,17 +68,29 @@ Policy · Zotero status · exact range · sentence worklist · tag placeholder v
 
 For a brief or A/B/TBD, inspect [the matching Zotero collections](zotero.md) first, then reconcile the three pools under R3. Rank by support for the claim and fit to the brief, regardless of discovery source. Deduplicate by work and version. Write only under temp; parent merges.
 
+### Evidence queue
+
+1. **Partition once.** Assign stable paragraph and sentence IDs against the current text. Give each sentence one owner. Split compound claims within its row. Keep a parent-owned queue with task ID, assigned IDs, state, attempt and any gap. Preserve the same IDs on retry.
+2. **Dispatch continuously.** Use the available worker slots after accounting for the parent and other active agents. Give each free worker one pending task. On completion collect its result and immediately dispatch the next ready task without waiting for a batch. Reuse workers where appropriate, with a fresh, self-contained brief. Do not assign the same work twice.
+3. **Provide local context.** Supply the section purpose, approved argument and terminology, assigned text and IDs, adjacent paragraphs for context only, source constraints, author briefs, citation policy, edit limits and relevant paths or collection keys. Exclude prior verdicts. Workers return evidence only, by message or in their own temporary task directory. Only the parent edits the manuscript, bibliography and shared ledger. Library changes require separate authorization.
+4. **Return evidence by sentence.** Include the decision, exact claim, source identifiers and location, what was measured and found, limitations or contrary evidence, access gaps and proposed citation placement. Flag unsupported wording. Suggest a representative study only when the surrounding prose needs a specific comparison, result or limitation. Explain the added value and proposed location. Leave the inclusion decision to the parent.
+5. **Accept or recheck.** Compare returned IDs with the assignment. Check claim coverage, actual source support, relevant population, task, outcome, version, access level and brief compliance. Verify pivotal claims against the original. Keep accepted rows. Return only missing or weak checks with precise questions. If a worker fails or a retry leaves gaps, the parent checks those claims inline. Record unresolved gaps explicitly and preserve open markers. Completion of a task alone never establishes support.
+
 ## Decisions A–E
 
 **A** keep · **B** replace · **C** no cite · **D** placeholder closed · **E** placeholder open
 
 ## Phase 3–4
 
-Integrate · audit (no new search). Ledger fields: `id, location, snippet, tag, decision, pools, keys, brief_status, rationale` (+ `tier`).
+**Integrate across paragraphs.** Recheck the source text against the assigned version and reassess changed passages before merging. Reconcile overlapping references by work and version, reuse valid keys and retain repeated citations where each claim needs support. Resolve conflicting interpretations against the original comparisons, preserve substantive disagreement and unify terminology. Choose where a representative study most improves the argument, avoiding duplicate accounts. Respect frozen prose, approved structure and meaning-change gates.
+
+**Audit.** Reconcile the final text with the ledger. Account for added, removed or split sentences and ensure one final decision per current sentence. Check for missing or duplicate IDs, unmatched keys, unresolved briefs and build warnings. If more research is needed, reopen Phase 2 for affected claims and repeat integration and audit. Report any remaining gap.
+
+Ledger fields: `id, location, snippet, tag, decision, pools, keys, brief_status, rationale` (+ `tier`). Link supporting locations and recheck status to the relevant rows.
 
 ## Completion report
 
-Scope (incl. tier) · sentence ledger · placeholder ledger · changes · evidence · risks
+Scope, actual tier and task counts, retries or inline checks, sentence and placeholder ledgers, integration decisions, evidence gaps and verification results.
 
 ## Quality checklist
 

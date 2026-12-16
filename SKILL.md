@@ -8,12 +8,12 @@ description: >-
   LaTeX/BibTeX workflows and citation verification. Skip ordinary
   correspondence, general research questions and unrelated code.
 metadata:
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.6.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.7.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
@@ -54,7 +54,7 @@ Use the closest row and combine rows when the task spans them. For project writi
 | Assess an argument, plan or draft a section, restructure (B/C) | [argument](modules/argument.md), [collaboration](modules/collaboration.md), [polish](modules/polish.md) |
 | Literature review, conceptual framing, synthesize or strengthen evidence | [argument](modules/argument.md), [synthesis](modules/synthesis.md), [polish](modules/polish.md). For structural edits also load [collaboration](modules/collaboration.md). |
 | Local wording or register (A) | [polish](modules/polish.md). Preserve the approved structure. |
-| Explicit citation pass / `【cite:…】` | [modules/citation.md](modules/citation.md), [modules/zotero.md](modules/zotero.md), contract §4 |
+| Citation integration or audit / `【cite:…】` | [modules/citation.md](modules/citation.md), [modules/zotero.md](modules/zotero.md), contract §4. Use the [evidence queue](modules/citation.md#evidence-queue) for parallel verification. |
 | Resource comparison table | [modules/table-verify.md](modules/table-verify.md), contract terminology |
 | IEEE compsoc journal format | [modules/venue/ieee-compsoc-journal.md](modules/venue/ieee-compsoc-journal.md) |
 | Cover / submission letter | Optional companion `nature-writing` (if absent: plain LaTeX letter) |

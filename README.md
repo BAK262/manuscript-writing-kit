@@ -5,7 +5,9 @@
 
 Academic writing with LaTeX and BibTeX, from manuscript setup and section drafting to Zotero literature selection, citation checks and literature tables.
 
-**Version:** 1.6.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.7.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+
+During [citation verification](modules/citation.md#evidence-queue), dispatch independent tasks as slots open. The parent checks gaps, reconciles evidence across paragraphs and integrates approved changes.
 
 For a new review or full rewrite, [draft in stages](modules/synthesis.md#staged-drafting). Consult classic and recent primary sources before and during writing. The uncited draft presents the complete field-level synthesis without examples or individual study accounts. After approval, verify each claim, insert citations and introduce a representative study only where it clarifies the argument. An explicit request for a cited draft takes precedence.
 
