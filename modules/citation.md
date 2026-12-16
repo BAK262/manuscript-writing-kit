@@ -4,6 +4,8 @@ Section-scoped LaTeX + BibTeX: per-sentence decisions, triple-pool retrieval, ev
 
 **Related:** [zotero.md](zotero.md) · Contract §4 · [../SKILL.md](../SKILL.md)
 
+For [staged reviews](synthesis.md#staged-drafting), this is the first stage where a representative study may be introduced. Decide from the surrounding argument whether a particular comparison, finding or limitation merits explanation. Prefer a citation alone when it suffices. Respect a frozen body and citation-only scope.
+
 ## Workflow overview
 
 ```mermaid

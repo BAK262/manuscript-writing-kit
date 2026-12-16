@@ -29,16 +29,19 @@ Before choosing the main line of a new review or rebuilding an existing one:
 For a new review or full rewrite, use this sequence by default. Respect direct requests for a cited draft, an already approved plan, selected stages or another delivery format. Read-only reviews, targeted evidence updates and local polish retain their own scope.
 
 1. Complete the field reading and organize the claims before drafting. Apply existing structural approval rules once. Approval of an outline covers that outline.
-2. Write connected prose in the author's register, using your own synthesis. In the uncited draft omit citation commands, author–year attribution, source lists and citation placeholders. Preserve concrete findings, informative comparisons, rival interpretations and necessary qualifications. Keep source traceability outside the prose per [verification guidance](zotero.md#verify-the-evidence). Do not strip citations from an existing manuscript without authorization to replace that text.
+2. **Uncited review.** Build a complete field-level argument in the author's register. Consult classic and current original papers before and during composition. Synthesize findings, meaningful contrasts, disagreements, null results and the conditions that change interpretation. Keep the evidence traceable [outside the prose](zotero.md#verify-the-evidence).
+   - No examples. Exclude hypothetical scenarios, illustrative cases and individual study accounts, including anonymous descriptions of a sample, procedure or result used to illustrate a point. Removing a lead-in or author name does not turn an example into synthesis.
+   - Omit citation commands, author–year attribution, source lists and placeholders. Preserve citations in existing text unless authorized to replace it.
+   - Read each paragraph for the scientific judgment it establishes. Recast case-led passages around what the evidence supports. When only a single source supports a claim, keep its narrow scope. Never inflate it into agreement across the field.
 3. Deliver the complete argument for the author's review. Unless the citation pass is already authorized for this stage, wait for confirmation of the content and logic before inserting references. An explicit request to wait always governs.
-4. Once approved, recheck support claim by claim, add citations at the appropriate granularity and verify the bibliography and build. Narrow unsupported statements or flag consequential revisions under the existing edit modes. Approval of prose cannot validate a claim.
+4. Once approved, recheck support claim by claim, add citations at the appropriate granularity and verify the bibliography and build. Only at this stage consider introducing a representative study. Include one only where its design, result or limitation materially clarifies the local argument and the authorized edit scope permits it. Otherwise attach citations directly to the synthesis. Narrow unsupported statements or flag consequential revisions under the existing edit modes. Approval of prose cannot validate a claim.
 
 ## Choose evidence by function
 
 | Reader needs | Useful treatment |
 |---|---|
 | Orientation | Define the concept and locate the research tradition. Cite a review for the broad claim. |
-| A reason to accept the claim | Explain a representative comparison, its measurement and the finding that matters. Verify study-specific statements in primary sources. |
+| A reason to accept the claim | Synthesize the relevant comparison and finding. Reserve descriptions of individual studies for the citation stage. |
 | Scope and uncertainty | Contrast conditions, populations, timescales or outcomes. Keep exceptions and consequential null results. |
 | A new inference | Identify what is shared across studies and where the author's inference begins. A precedent for a task does not establish a standard label or taxonomy. |
 
@@ -46,7 +49,7 @@ When evidence feels thin, diagnose missing support, insufficient design detail, 
 
 ## Compose the synthesis
 
-- Group findings by convergence, extension, qualification or conflict. Make the contribution of each evidence group clear. Reserve individual study accounts for decisive designs, instructive contrasts or limits that a summary would obscure. Let the evidence determine whether any progression exists.
+- Group findings by convergence, extension, qualification or conflict. Make the contribution of each evidence group clear. During citation integration, reserve individual study accounts for decisive designs, instructive contrasts or limits that a summary would obscure. Let the evidence determine whether any progression exists.
 - Alternate concrete evidence with brief judgments where readers need orientation. Each judgment must follow from the source and advance the section. Avoid forcing a link to the author's design after every study.
 - Preserve the distinctions between manipulation and inferred process, measured association and mechanism, group difference and interaction, feasibility and demonstrated generalization. When studies use adjacent tasks, state what transfers and what remains open.
 - Close on a substantive judgment. Identify a genuine limit, a comparison now possible or the theoretical question the evidence leaves open. Never invent a gap to justify a chosen design.
@@ -55,7 +58,7 @@ When evidence feels thin, diagnose missing support, insufficient design detail, 
 
 - A sentence, clause or parallel phrase can carry several references. Group studies at the smallest claim they jointly support. When the evidence differs by component, attach citations locally. Check that no source appears to support neighboring claims it never tested.
 - Keep the population, task, comparison and outcome that determine whether pooling is defensible. Distinguish independent replications from analyses of the same sample. State material disagreement or a null result where it changes the interpretation.
-- Use an actual observation for an empirical premise. A hypothetical example may clarify a definition, but cannot establish frequency, association or mechanism. Remove it if the evidence already illustrates the point.
+- Ground empirical premises in observations. During uncited drafting, state the supported relation directly. Check that no example has survived as an anecdote, a hypothetical contrast or an unnamed experiment.
 - Where several interpretations fit, choose the supported one most relevant to the subsection. Explain its implication before moving on. Let a remaining question follow from established concepts and introduce a new paradigm where it will be examined. Avoid a string of rhetorical questions or a required summary after every study.
 
 See the Chinese examples on [grouped citations](../examples/revision-judgment-zh.md#case-6) and [preserving the point](../examples/revision-judgment-zh.md#case-7).
@@ -63,7 +66,7 @@ See the Chinese examples on [grouped citations](../examples/revision-judgment-zh
 ## Test the argument
 
 - Read the opening and each paragraph's main claim. Replace empty statements about progress with the specific earlier view, new finding and consequence, or state the current understanding directly. A historical opening needs evidence for the history and a reason to begin there.
-- Mentally remove the most memorable study or example. The section's question should still justify the order and relative space given to its topics. Reduce side branches introduced solely to accommodate an example. Give a peripheral topic room when it changes the interpretation. Reserve later sections' central comparisons for those sections.
+- For cited prose, mentally remove the most memorable study or example. The section's question should still justify the order and relative space given to its topics. Reduce side branches introduced solely to accommodate an example. Give a peripheral topic room when it changes the interpretation. Reserve later sections' central comparisons for those sections.
 - Read without author names. If only a series of procedures remains, synthesize the results. If only definitions, conditional predictions or descriptions of possible analyses remain, recover what studies actually found, including disagreement and uncertainty. Neither check calls for deleting useful topic sentences.
 - End with the strongest warranted judgment. A research question follows from a specific unresolved issue. Avoid turning every paragraph into a rationale for the manuscript's own design.
 

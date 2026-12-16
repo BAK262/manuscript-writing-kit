@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 1.6.0
+
+- Require example-free field synthesis during uncited review drafting. Consult original studies throughout and defer optional study descriptions to citation integration.
+
 ## 1.5.0
 
 - Define literature reviews around evolving knowledge, competing explanations and evidence limits.

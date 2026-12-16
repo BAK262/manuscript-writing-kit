@@ -5,9 +5,9 @@
 
 Academic writing with LaTeX and BibTeX, from manuscript setup and section drafting to Zotero literature selection, citation checks and literature tables.
 
-**Version:** 1.5.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.6.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
-For a new literature review or full rewrite, first compare recent reviews with primary findings. By default, [draft in stages](modules/synthesis.md#staged-drafting). Present a complete synthesis without citation markers for content review, then verify and insert references after approval. An explicit request for a cited draft takes precedence.
+For a new review or full rewrite, [draft in stages](modules/synthesis.md#staged-drafting). Consult classic and recent primary sources before and during writing. The uncited draft presents the complete field-level synthesis without examples or individual study accounts. After approval, verify each claim, insert citations and introduce a representative study only where it clarifies the argument. An explicit request for a cited draft takes precedence.
 
 For chapter revisions, use the [review sequence](modules/synthesis.md#review-sequence) to check the argument, update evidence and group citations by finding. The [paragraph check](modules/polish.md#paragraph-check) preserves substantive transitions during wording edits.
 
