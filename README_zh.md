@@ -7,7 +7,9 @@
 
 [示例 13–17](examples/revision-judgment-zh.md#case-13) 结合情绪表达研究的写作实践，说明如何根据科学问题组织证据、判断推论范围。
 
-**版本：** 1.10.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+**版本：** 1.11.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+
+[确定交付范围](SKILL.md#start-with-the-requested-outcome) · [按任务选模块](SKILL.md#routing-protocol) · [维护写作合同](modules/contract/module.md#contract-maintenance)
 
 [引文核查](modules/citation.md#evidence-queue)按可用并发名额动态派发任务。子代理逐句返回证据，主代理复核缺口、协调跨段引用和代表性研究的取舍，统一修改正文与BibTeX 文件。
 

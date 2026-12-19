@@ -11,13 +11,20 @@ Kit **module** (not a standalone Cursor skill). SSOT framework for what a paper 
 - Auditing terminology drift, claim inflation, or abstract–body mismatch
 - Pre-submission consistency pass
 
+## Contract maintenance
+
+1. Identify whether the author wants a read-only assessment, a contract revision, or propagation into other artifacts. Check current decisions, provisional material and the [abstract gate](#hard-gate-agent).
+2. For an existing contract, start with its own task index and affected clauses. Map the template by purpose. Preserve project-specific structure, exceptions and approved terminology.
+3. For reorganization, group tasks by what readers need to do. Put shared constraints before specialized paths, keep history distinct from current instructions and link to the controlling rule. Preserve externally referenced headings or provide equivalent anchors.
+4. Compare original and revised clauses, including qualifiers, examples, exceptions and links. Test representative tasks from the entry point. Report any unresolved divergence separately. Propagate only within the authorized scope.
+
 ## Universal principles
 
 ### 1. Narrative authority
 
 After the author **freezes** the abstract ([bootstrap.md](../bootstrap.md)), the **abstract** is the highest standard for story, wording, and claim scope.
 
-On conflict: revise body (and floats) to match the abstract, then update the contract.
+When authorized to reconcile a conflict, revise the body and floats to match the abstract, then update the contract. Flag conflicts outside the requested scope.
 
 ### 2. Guardrails, not word substitution
 
@@ -98,7 +105,7 @@ Claim-specific `\cite{}`. Reviews for broad framing; primary sources for methods
 |----------|----------------------|
 | **A** | Language-only in manuscript; term consistency per contract |
 | **B** | Structure-safe manuscript edits (**confirm gate required**) |
-| **C** / explicit ask | Contract update + propagate (scientific meaning needs user approval) |
+| **C** / explicit ask | Contract update and any authorized propagation (scientific meaning needs user approval) |
 
 **Conflict order:** frozen abstract (if any) → confirmed project decisions → approved style anchor for this scope → target draft. Treat provisional text as provisional.
 

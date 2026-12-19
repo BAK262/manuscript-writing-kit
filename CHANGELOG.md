@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.11.0
+
+- Select the deliverable before choosing writing, evidence or project modules. Separate read-only review, approved edits and contract maintenance.
+- Add contract navigation and preservation checks for projects with custom layouts.
+
 ## 1.10.0
 
 - Base structural choices on the scientific question, reader context and evidence. Keep local revision decisions scoped to their project.

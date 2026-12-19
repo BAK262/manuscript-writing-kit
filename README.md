@@ -7,7 +7,9 @@ Academic writing with LaTeX and BibTeX, from manuscript setup and section drafti
 
 [Cases 13–17](examples/revision-judgment-zh.md#case-13) illustrate how the scientific question guides the organization of evidence and the limits of inference.
 
-**Version:** 1.10.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.11.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+
+[Choose the deliverable](SKILL.md#start-with-the-requested-outcome) · [Find the relevant modules](SKILL.md#routing-protocol) · [Maintain a contract](modules/contract/module.md#contract-maintenance)
 
 During [citation verification](modules/citation.md#evidence-queue), dispatch independent tasks as slots open. The parent checks gaps, reconciles evidence across paragraphs and integrates approved changes.
 
