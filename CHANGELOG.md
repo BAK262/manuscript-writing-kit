@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 1.12.0
+
+- Add whole-manuscript review, multi-study synthesis, a worked example of evidence and implications, stand-alone abstracts and checks for figures and supplements.
+- Clarify how to apply approved examples, preserve accepted drafts and diagnose difficult comparisons.
+
 ## 1.11.0
 
 - Select the deliverable before choosing writing, evidence or project modules. Separate read-only review, approved edits and contract maintenance.

@@ -7,7 +7,7 @@ Academic writing with LaTeX and BibTeX, from manuscript setup and section drafti
 
 [Cases 13–17](examples/revision-judgment-zh.md#case-13) illustrate how the scientific question guides the organization of evidence and the limits of inference.
 
-**Version:** 1.11.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
+**Version:** 1.12.0 · [CHANGELOG](CHANGELOG.md) · [License](LICENSE) · Agent entry: [SKILL.md](SKILL.md)
 
 [Choose the deliverable](SKILL.md#start-with-the-requested-outcome) · [Find the relevant modules](SKILL.md#routing-protocol) · [Maintain a contract](modules/contract/module.md#contract-maintenance)
 
@@ -102,7 +102,7 @@ List structural edits first; apply after confirmation.
 |------|------|
 | `SKILL.md` | Agent router (intent → modules) |
 | `modules/` | Environment, bootstrap, collaboration, contract, polish, citation, Zotero, table verify, venue |
-| Writing guidance | [Argument](modules/argument.md) · [Evidence synthesis](modules/synthesis.md) · [Polish](modules/polish.md) |
+| Writing guidance | [Whole manuscript](modules/whole-manuscript.md) · [Argument](modules/argument.md) · [Evidence synthesis](modules/synthesis.md) · [Polish](modules/polish.md) |
 | `examples/` | Worked examples, including [Chinese before-and-after revisions](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | Request skeletons |
 

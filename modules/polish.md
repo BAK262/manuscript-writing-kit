@@ -73,6 +73,14 @@ For a qualification, identify the claim it limits and the mistaken inference it 
 
 Even a unique sentence can add little. Try removing an explanation. Can the intended reader still recover the finding, its meaning, the premise for the next step and any consequential limitation? Compress self-evident steps. Spell out the premise where a change of measure, population or explanatory level affects the inference. Keep operational details here only if they affect interpretation or the passage is itself about methods. See [Case 15](../examples/revision-judgment-zh.md#case-15).
 
+## Diagnose where the reader loses the thread
+
+Read once in order, without relying on later clarification. Mark the first sentence whose purpose, speaker, comparator or logical status is unclear. A familiar observation, a prior finding or a question can open the paragraph when the reader understands why it matters here. Restore a missing premise before adding a connective. Use a connective when the relation is already established. A succession of questions cannot supply missing evidence.
+
+For example, “两组的判断都更准确，这一差异在延迟测验中也存在” leaves two comparisons unresolved. If the evidence compares each group with its own baseline, write “即时测验中，两组的判断准确率均高于各自的前测水平。延迟测验中，两组仍保持这一优势。” A claim that one group improved more needs a comparison of gains. Preserve the same distinction when compressing prose or translating a summary.
+
+Use a stable term for the construct and a short operational gloss at a genuine change of perspective. If repeated paraphrases seem necessary, test the term in a question, a method, a finding and an implication before proposing a rename. Split sentences where the reporter, comparison or level of explanation changes. Keep one inferential move together even when it spans several sentences.
+
 ## Citation touch during polish
 
 - Mode A: no move/add/remove `\cite{}` unless factual mismatch.

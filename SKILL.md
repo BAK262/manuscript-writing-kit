@@ -2,18 +2,18 @@
 name: manuscript-writing-kit
 description: >-
   Draft, review, reorganize or polish academic manuscripts, theses and
-  literature reviews, including Chinese 学位论文、文献综述、章节论证、证据综合与学术润色.
+  literature reviews, including Chinese 学位论文、文献综述、全文统稿、摘要、讨论与结论、章节论证、证据综合与学术润色.
   Use for manuscript style anchors, author comments, writing contracts,
   Zotero collection-based drafting, manuscript reference management,
   LaTeX/BibTeX workflows and citation verification. Skip ordinary
   correspondence, general research questions and unrelated code.
 metadata:
-  version: "1.11.0"
+  version: "1.12.0"
 ---
 
 # Manuscript Writing Kit
 
-**v1.11.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
+**v1.12.0** — LaTeX + BibTeX manuscripts. **One entry; load modules by intent.**
 
 Use implicit selection where supported or invoke explicitly. Read the module paths for the current intent before editing.
 
@@ -60,6 +60,7 @@ Use the closest row and combine rows when the task spans them. For project writi
 
 | Intent | Load |
 |--------|------|
+| Whole-manuscript review, multi-study integration, abstract, discussion, conclusion or supplementary material | [Whole manuscript](modules/whole-manuscript.md) and [argument](modules/argument.md). For revisions use [collaboration](modules/collaboration.md) and [polish](modules/polish.md). Follow the agreed verification scope, including source-only work. |
 | Local wording or register (A) | [polish](modules/polish.md). Preserve the approved structure. |
 | Assess an argument, plan or draft a section, restructure (B/C) | [argument](modules/argument.md), [collaboration](modules/collaboration.md), [polish](modules/polish.md) |
 | Apply related author comments or reassess a broken argument | [Interpret revisions together](modules/collaboration.md#interpret-revisions-as-a-whole) and [reset the logic](modules/collaboration.md#logic-chain-reset) when needed. Use the writing row for the affected text. |
@@ -119,6 +120,7 @@ Use the modules as criteria for judgment. Let the scientific purpose, reader's n
 | [modules/bootstrap.md](modules/bootstrap.md) | Chronology + freeze hard gate |
 | [modules/collaboration.md](modules/collaboration.md) | Multi-pass + prompt grammar |
 | [modules/contract/module.md](modules/contract/module.md) | Claim/naming SSOT framework |
+| [modules/whole-manuscript.md](modules/whole-manuscript.md) | Thesis structure, contributions, abstract, synthesis and presentation |
 | [modules/argument.md](modules/argument.md) | Section purpose, argument diagnosis, linked feedback |
 | [modules/synthesis.md](modules/synthesis.md) | Literature synthesis, evidence boundaries and depth |
 | [modules/polish.md](modules/polish.md) | Prose targets, modes A/B/C |

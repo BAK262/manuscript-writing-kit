@@ -7,7 +7,7 @@
 
 [示例 13–17](examples/revision-judgment-zh.md#case-13) 结合情绪表达研究的写作实践，说明如何根据科学问题组织证据、判断推论范围。
 
-**版本：** 1.11.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
+**版本：** 1.12.0 · [CHANGELOG](CHANGELOG.md) · [许可](LICENSE) · Agent 入口：[SKILL.md](SKILL.md)
 
 [确定交付范围](SKILL.md#start-with-the-requested-outcome) · [按任务选模块](SKILL.md#routing-protocol) · [维护写作合同](modules/contract/module.md#contract-maintenance)
 
@@ -102,7 +102,7 @@ Mode B，范围 @main.tex Related Work。
 |------|------|
 | `SKILL.md` | Agent 按意图加载模块 |
 | `modules/` | 环境、bootstrap、协作、契约、润色、引用、Zotero、表核、venue |
-| 写作指导 | [章节论证](modules/argument.md) · [文献综合](modules/synthesis.md) · [润色](modules/polish.md) |
+| 写作指导 | [全文统稿与贡献提炼](modules/whole-manuscript.md) · [章节论证](modules/argument.md) · [文献综合](modules/synthesis.md) · [润色](modules/polish.md) |
 | `examples/` | 写作示例，包括[中文学术写作修改前后对照](examples/revision-judgment-zh.md) |
 | `prompts/request-templates.md` | 请求骨架 |
 

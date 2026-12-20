@@ -20,6 +20,12 @@ One section (or smaller range) at a time:
 
 **Combined pass:** When the author explicitly requests both passes and approves the structure, apply B then A in the same scope. Natural language is sufficient. Confirm proposed structural changes beyond that scope before applying them.
 
+## Apply an approved direction
+
+When an author wants examples before changes, show enough continuous original and proposed text to judge the transition. Choose cases that exercise different decisions, including one where the apparent rule would harm the argument. State the proposed reach. Approval of a direction covers matching cases within that reach. Approval of exact wording preserves that wording. A local exception stays local.
+
+Before writing, identify the latest accepted text and incorporate subsequent corrections. Compare the saved passage with that version, especially after shortening, translating or switching branches. Never silently substitute an earlier draft or a newly compressed variant. If an approved text conflicts with a limit, surface the trade-off. Check nearby dependencies and return to the highest-priority open issue within scope.
+
 ## Interpret revisions as a whole
 
 When asked to learn from an author's revision, compare the latest author text with the actual preceding draft. Identify what survived as well as what moved, changed or disappeared. For each transferable choice, explain when it helps and what inference it makes easier. Reconsider earlier advice when the author kept a passage you proposed cutting. Distinguish observed edits from inferred motives. When learning from a local decision, extract the problem it solved, the conditions that made it useful and the criterion for choosing differently elsewhere. Keep chapter-specific sequences, paragraph counts and preferred sentence positions in the project context. An omission alone does not establish a general prohibition, a change of research plan or approval of the underlying evidence.
